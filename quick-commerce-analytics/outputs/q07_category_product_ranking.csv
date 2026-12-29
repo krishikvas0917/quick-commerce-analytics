@@ -1,0 +1,31 @@
+category,category_rank,product_id,product_name,net_sales
+Baby & Pet Care,1,908,Orchard Baby Wipes,19438.1
+Baby & Pet Care,2,948,Orchard Baby Lotion,19334.1
+Baby & Pet Care,3,919,Haven Baby Soap,18295.9
+Bakery,1,873,River Bagel,18464.4
+Bakery,2,867,Mosaic Croissant,16836.6
+Bakery,3,827,Mosaic Pav,16828.35
+Beverages,1,490,Saffron Coconut Water,32300.7
+Beverages,2,418,Orchard Soda,29946.0
+Beverages,3,433,River Tea,29824.2
+Dairy & Eggs,1,115,Cedar Curd,72376.6
+Dairy & Eggs,2,134,Meadow Butter,72278.5
+Dairy & Eggs,3,139,Haven Butter,69426.0
+Fresh Produce,1,11,Aster Banana,32794.0
+Fresh Produce,2,95,Cedar Orange,29691.2
+Fresh Produce,3,1,Aster Apple,28915.25
+Frozen Foods,1,709,Haven Peas,30786.25
+Frozen Foods,2,718,Orchard Corn,28855.0
+Frozen Foods,3,744,Meadow Paratha,28485.0
+Home Care,1,604,Meadow Detergent,25506.95
+Home Care,2,611,Aster Dishwash,25314.1
+Home Care,3,677,Mosaic Glass Cleaner,25179.0
+Personal Care,1,512,Nova Shampoo,45763.2
+Personal Care,2,551,Aster Lotion,45302.95
+Personal Care,3,522,Nova Toothpaste,41595.5
+Snacks,1,329,Haven Namkeen,45357.3
+Snacks,2,309,Haven Chips,45235.5
+Snacks,3,387,Mosaic Wafer,45168.6
+Staples,1,230,Saffron Dal,86275.0
+Staples,2,201,Aster Rice,84563.5
+Staples,3,243,River Salt,83650.0

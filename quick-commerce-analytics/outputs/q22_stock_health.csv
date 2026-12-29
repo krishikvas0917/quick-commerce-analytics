@@ -1,0 +1,7 @@
+city,sku_locations,out_of_stock,low_stock,stockout_pct
+Gurugram,5000,194,1309,3.88
+Bengaluru,5000,190,1305,3.8
+Mumbai,5000,189,1300,3.78
+Delhi,5000,174,1329,3.48
+Noida,5000,173,1325,3.46
+Hyderabad,5000,164,1297,3.28

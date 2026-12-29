@@ -1,0 +1,5 @@
+discount_band,delivered_orders,net_sales,gross_margin_pct,avg_contribution
+No discount,9199,2737923.0,30.19,66.71
+Up to 5%,18597,10046903.3,28.03,122.45
+>5% to 10%,14699,7075580.9,24.78,91.57
+>10%,5053,1982010.2,20.04,53.22

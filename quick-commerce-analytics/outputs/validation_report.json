@@ -1,0 +1,18 @@
+{
+  "total_source_rows": 341030,
+  "counts": {
+    "customers": 10000,
+    "stores": 30,
+    "products": 1000,
+    "orders": 50000,
+    "order_items": 150000,
+    "deliveries": 50000,
+    "payments": 50000,
+    "inventory": 30000
+  },
+  "quality_checks_passed": 9,
+  "analytics_queries_passed": 32,
+  "engine": "SQLite 3.55.0",
+  "mysql_native_runtime_tested": false,
+  "delivered_order_revenue_inr": "22389834.40"
+}

@@ -1,0 +1,1001 @@
+product_id,product_name,category,brand,list_price,unit_cost
+1,Aster Apple,Fresh Produce,Aster,91.00,73.17
+2,Nova Apple,Fresh Produce,Nova,73.00,50.60
+3,River Apple,Fresh Produce,River,60.00,40.91
+4,Meadow Apple,Fresh Produce,Meadow,74.00,56.94
+5,Cedar Apple,Fresh Produce,Cedar,29.00,20.32
+6,Harvest Apple,Fresh Produce,Harvest,76.00,41.36
+7,Mosaic Apple,Fresh Produce,Mosaic,60.00,34.49
+8,Orchard Apple,Fresh Produce,Orchard,37.00,20.11
+9,Haven Apple,Fresh Produce,Haven,50.00,37.67
+10,Saffron Apple,Fresh Produce,Saffron,36.00,20.57
+11,Aster Banana,Fresh Produce,Aster,95.00,65.00
+12,Nova Banana,Fresh Produce,Nova,56.00,33.50
+13,River Banana,Fresh Produce,River,47.00,26.30
+14,Meadow Banana,Fresh Produce,Meadow,50.00,28.98
+15,Cedar Banana,Fresh Produce,Cedar,63.00,52.62
+16,Harvest Banana,Fresh Produce,Harvest,43.00,32.43
+17,Mosaic Banana,Fresh Produce,Mosaic,72.00,49.92
+18,Orchard Banana,Fresh Produce,Orchard,49.00,37.15
+19,Haven Banana,Fresh Produce,Haven,36.00,22.31
+20,Saffron Banana,Fresh Produce,Saffron,24.00,16.16
+21,Aster Tomato,Fresh Produce,Aster,37.00,25.72
+22,Nova Tomato,Fresh Produce,Nova,79.00,47.36
+23,River Tomato,Fresh Produce,River,88.00,70.06
+24,Meadow Tomato,Fresh Produce,Meadow,37.00,23.53
+25,Cedar Tomato,Fresh Produce,Cedar,54.00,43.94
+26,Harvest Tomato,Fresh Produce,Harvest,64.00,54.54
+27,Mosaic Tomato,Fresh Produce,Mosaic,57.00,34.59
+28,Orchard Tomato,Fresh Produce,Orchard,42.00,33.53
+29,Haven Tomato,Fresh Produce,Haven,58.00,42.10
+30,Saffron Tomato,Fresh Produce,Saffron,61.00,38.12
+31,Aster Potato,Fresh Produce,Aster,67.00,48.94
+32,Nova Potato,Fresh Produce,Nova,50.00,33.80
+33,River Potato,Fresh Produce,River,41.00,24.97
+34,Meadow Potato,Fresh Produce,Meadow,39.00,21.50
+35,Cedar Potato,Fresh Produce,Cedar,62.00,46.35
+36,Harvest Potato,Fresh Produce,Harvest,76.00,56.48
+37,Mosaic Potato,Fresh Produce,Mosaic,44.00,33.80
+38,Orchard Potato,Fresh Produce,Orchard,49.00,29.45
+39,Haven Potato,Fresh Produce,Haven,59.00,44.72
+40,Saffron Potato,Fresh Produce,Saffron,41.00,22.12
+41,Aster Onion,Fresh Produce,Aster,49.00,26.97
+42,Nova Onion,Fresh Produce,Nova,41.00,23.32
+43,River Onion,Fresh Produce,River,34.00,25.30
+44,Meadow Onion,Fresh Produce,Meadow,62.00,50.05
+45,Cedar Onion,Fresh Produce,Cedar,54.00,35.48
+46,Harvest Onion,Fresh Produce,Harvest,27.00,14.97
+47,Mosaic Onion,Fresh Produce,Mosaic,46.00,25.34
+48,Orchard Onion,Fresh Produce,Orchard,32.00,22.63
+49,Haven Onion,Fresh Produce,Haven,63.00,42.49
+50,Saffron Onion,Fresh Produce,Saffron,74.00,47.40
+51,Aster Carrot,Fresh Produce,Aster,54.00,38.74
+52,Nova Carrot,Fresh Produce,Nova,69.00,47.10
+53,River Carrot,Fresh Produce,River,74.00,59.72
+54,Meadow Carrot,Fresh Produce,Meadow,34.00,23.25
+55,Cedar Carrot,Fresh Produce,Cedar,74.00,60.48
+56,Harvest Carrot,Fresh Produce,Harvest,41.00,33.34
+57,Mosaic Carrot,Fresh Produce,Mosaic,40.00,33.87
+58,Orchard Carrot,Fresh Produce,Orchard,34.00,18.59
+59,Haven Carrot,Fresh Produce,Haven,53.00,37.25
+60,Saffron Carrot,Fresh Produce,Saffron,59.00,49.29
+61,Aster Cucumber,Fresh Produce,Aster,44.00,29.73
+62,Nova Cucumber,Fresh Produce,Nova,69.00,39.70
+63,River Cucumber,Fresh Produce,River,58.00,31.73
+64,Meadow Cucumber,Fresh Produce,Meadow,67.00,53.45
+65,Cedar Cucumber,Fresh Produce,Cedar,44.00,33.35
+66,Harvest Cucumber,Fresh Produce,Harvest,72.00,39.70
+67,Mosaic Cucumber,Fresh Produce,Mosaic,64.00,48.39
+68,Orchard Cucumber,Fresh Produce,Orchard,90.00,75.55
+69,Haven Cucumber,Fresh Produce,Haven,72.00,39.29
+70,Saffron Cucumber,Fresh Produce,Saffron,44.00,28.70
+71,Aster Spinach,Fresh Produce,Aster,62.00,49.60
+72,Nova Spinach,Fresh Produce,Nova,91.00,66.63
+73,River Spinach,Fresh Produce,River,54.00,43.87
+74,Meadow Spinach,Fresh Produce,Meadow,88.00,54.31
+75,Cedar Spinach,Fresh Produce,Cedar,61.00,47.26
+76,Harvest Spinach,Fresh Produce,Harvest,78.00,47.08
+77,Mosaic Spinach,Fresh Produce,Mosaic,42.00,32.78
+78,Orchard Spinach,Fresh Produce,Orchard,56.00,42.50
+79,Haven Spinach,Fresh Produce,Haven,82.00,67.91
+80,Saffron Spinach,Fresh Produce,Saffron,35.00,19.14
+81,Aster Mango,Fresh Produce,Aster,80.00,48.32
+82,Nova Mango,Fresh Produce,Nova,77.00,50.99
+83,River Mango,Fresh Produce,River,47.00,35.20
+84,Meadow Mango,Fresh Produce,Meadow,48.00,27.44
+85,Cedar Mango,Fresh Produce,Cedar,41.00,34.04
+86,Harvest Mango,Fresh Produce,Harvest,54.00,43.35
+87,Mosaic Mango,Fresh Produce,Mosaic,63.00,54.11
+88,Orchard Mango,Fresh Produce,Orchard,63.00,40.09
+89,Haven Mango,Fresh Produce,Haven,31.00,17.60
+90,Saffron Mango,Fresh Produce,Saffron,43.00,29.48
+91,Aster Orange,Fresh Produce,Aster,44.00,33.13
+92,Nova Orange,Fresh Produce,Nova,39.00,32.65
+93,River Orange,Fresh Produce,River,64.00,42.50
+94,Meadow Orange,Fresh Produce,Meadow,52.00,36.13
+95,Cedar Orange,Fresh Produce,Cedar,88.00,68.04
+96,Harvest Orange,Fresh Produce,Harvest,50.00,26.99
+97,Mosaic Orange,Fresh Produce,Mosaic,43.00,33.05
+98,Orchard Orange,Fresh Produce,Orchard,70.00,42.78
+99,Haven Orange,Fresh Produce,Haven,30.00,18.14
+100,Saffron Orange,Fresh Produce,Saffron,53.00,36.23
+101,Aster Milk,Dairy & Eggs,Aster,123.00,99.89
+102,Nova Milk,Dairy & Eggs,Nova,140.00,74.47
+103,River Milk,Dairy & Eggs,River,198.00,154.64
+104,Meadow Milk,Dairy & Eggs,Meadow,118.00,88.26
+105,Cedar Milk,Dairy & Eggs,Cedar,91.00,74.31
+106,Harvest Milk,Dairy & Eggs,Harvest,101.00,75.32
+107,Mosaic Milk,Dairy & Eggs,Mosaic,179.00,97.42
+108,Orchard Milk,Dairy & Eggs,Orchard,54.00,36.03
+109,Haven Milk,Dairy & Eggs,Haven,149.00,100.81
+110,Saffron Milk,Dairy & Eggs,Saffron,68.00,49.47
+111,Aster Curd,Dairy & Eggs,Aster,121.00,82.50
+112,Nova Curd,Dairy & Eggs,Nova,80.00,44.70
+113,River Curd,Dairy & Eggs,River,124.00,80.25
+114,Meadow Curd,Dairy & Eggs,Meadow,47.00,36.28
+115,Cedar Curd,Dairy & Eggs,Cedar,202.00,125.83
+116,Harvest Curd,Dairy & Eggs,Harvest,99.00,78.15
+117,Mosaic Curd,Dairy & Eggs,Mosaic,93.00,77.48
+118,Orchard Curd,Dairy & Eggs,Orchard,136.00,116.22
+119,Haven Curd,Dairy & Eggs,Haven,114.00,83.29
+120,Saffron Curd,Dairy & Eggs,Saffron,124.00,96.86
+121,Aster Paneer,Dairy & Eggs,Aster,112.00,91.02
+122,Nova Paneer,Dairy & Eggs,Nova,152.00,90.93
+123,River Paneer,Dairy & Eggs,River,62.00,46.47
+124,Meadow Paneer,Dairy & Eggs,Meadow,91.00,61.18
+125,Cedar Paneer,Dairy & Eggs,Cedar,84.00,47.35
+126,Harvest Paneer,Dairy & Eggs,Harvest,67.00,52.46
+127,Mosaic Paneer,Dairy & Eggs,Mosaic,73.00,62.65
+128,Orchard Paneer,Dairy & Eggs,Orchard,121.00,90.65
+129,Haven Paneer,Dairy & Eggs,Haven,89.00,50.01
+130,Saffron Paneer,Dairy & Eggs,Saffron,117.00,99.58
+131,Aster Butter,Dairy & Eggs,Aster,141.00,121.20
+132,Nova Butter,Dairy & Eggs,Nova,194.00,154.37
+133,River Butter,Dairy & Eggs,River,109.00,58.48
+134,Meadow Butter,Dairy & Eggs,Meadow,214.00,165.97
+135,Cedar Butter,Dairy & Eggs,Cedar,119.00,67.11
+136,Harvest Butter,Dairy & Eggs,Harvest,126.00,91.46
+137,Mosaic Butter,Dairy & Eggs,Mosaic,98.00,76.88
+138,Orchard Butter,Dairy & Eggs,Orchard,160.00,125.71
+139,Haven Butter,Dairy & Eggs,Haven,190.00,116.51
+140,Saffron Butter,Dairy & Eggs,Saffron,58.00,42.02
+141,Aster Cheese,Dairy & Eggs,Aster,100.00,60.77
+142,Nova Cheese,Dairy & Eggs,Nova,75.00,48.66
+143,River Cheese,Dairy & Eggs,River,182.00,101.25
+144,Meadow Cheese,Dairy & Eggs,Meadow,71.00,45.43
+145,Cedar Cheese,Dairy & Eggs,Cedar,62.00,36.30
+146,Harvest Cheese,Dairy & Eggs,Harvest,153.00,103.60
+147,Mosaic Cheese,Dairy & Eggs,Mosaic,153.00,130.27
+148,Orchard Cheese,Dairy & Eggs,Orchard,69.00,53.26
+149,Haven Cheese,Dairy & Eggs,Haven,136.00,102.51
+150,Saffron Cheese,Dairy & Eggs,Saffron,161.00,86.21
+151,Aster Eggs,Dairy & Eggs,Aster,94.00,65.45
+152,Nova Eggs,Dairy & Eggs,Nova,161.00,119.87
+153,River Eggs,Dairy & Eggs,River,62.00,37.02
+154,Meadow Eggs,Dairy & Eggs,Meadow,130.00,71.30
+155,Cedar Eggs,Dairy & Eggs,Cedar,79.00,57.34
+156,Harvest Eggs,Dairy & Eggs,Harvest,92.00,59.48
+157,Mosaic Eggs,Dairy & Eggs,Mosaic,166.00,93.13
+158,Orchard Eggs,Dairy & Eggs,Orchard,41.00,29.13
+159,Haven Eggs,Dairy & Eggs,Haven,101.00,62.25
+160,Saffron Eggs,Dairy & Eggs,Saffron,160.00,132.01
+161,Aster Yogurt,Dairy & Eggs,Aster,177.00,141.06
+162,Nova Yogurt,Dairy & Eggs,Nova,123.00,104.97
+163,River Yogurt,Dairy & Eggs,River,118.00,70.79
+164,Meadow Yogurt,Dairy & Eggs,Meadow,195.00,153.97
+165,Cedar Yogurt,Dairy & Eggs,Cedar,132.00,72.07
+166,Harvest Yogurt,Dairy & Eggs,Harvest,179.00,146.23
+167,Mosaic Yogurt,Dairy & Eggs,Mosaic,140.00,76.51
+168,Orchard Yogurt,Dairy & Eggs,Orchard,74.00,43.71
+169,Haven Yogurt,Dairy & Eggs,Haven,100.00,66.58
+170,Saffron Yogurt,Dairy & Eggs,Saffron,74.00,47.86
+171,Aster Cream,Dairy & Eggs,Aster,117.00,97.85
+172,Nova Cream,Dairy & Eggs,Nova,186.00,152.37
+173,River Cream,Dairy & Eggs,River,197.00,111.29
+174,Meadow Cream,Dairy & Eggs,Meadow,162.00,117.72
+175,Cedar Cream,Dairy & Eggs,Cedar,54.00,31.26
+176,Harvest Cream,Dairy & Eggs,Harvest,137.00,99.80
+177,Mosaic Cream,Dairy & Eggs,Mosaic,104.00,57.31
+178,Orchard Cream,Dairy & Eggs,Orchard,99.00,59.41
+179,Haven Cream,Dairy & Eggs,Haven,135.00,110.84
+180,Saffron Cream,Dairy & Eggs,Saffron,208.00,136.96
+181,Aster Lassi,Dairy & Eggs,Aster,181.00,144.60
+182,Nova Lassi,Dairy & Eggs,Nova,57.00,38.06
+183,River Lassi,Dairy & Eggs,River,78.00,50.00
+184,Meadow Lassi,Dairy & Eggs,Meadow,67.00,41.46
+185,Cedar Lassi,Dairy & Eggs,Cedar,87.00,63.77
+186,Harvest Lassi,Dairy & Eggs,Harvest,164.00,134.50
+187,Mosaic Lassi,Dairy & Eggs,Mosaic,82.00,52.03
+188,Orchard Lassi,Dairy & Eggs,Orchard,77.00,59.19
+189,Haven Lassi,Dairy & Eggs,Haven,98.00,82.88
+190,Saffron Lassi,Dairy & Eggs,Saffron,179.00,135.42
+191,Aster Buttermilk,Dairy & Eggs,Aster,112.00,93.47
+192,Nova Buttermilk,Dairy & Eggs,Nova,121.00,71.64
+193,River Buttermilk,Dairy & Eggs,River,95.00,60.72
+194,Meadow Buttermilk,Dairy & Eggs,Meadow,172.00,110.33
+195,Cedar Buttermilk,Dairy & Eggs,Cedar,77.00,60.58
+196,Harvest Buttermilk,Dairy & Eggs,Harvest,115.00,67.02
+197,Mosaic Buttermilk,Dairy & Eggs,Mosaic,75.00,44.50
+198,Orchard Buttermilk,Dairy & Eggs,Orchard,52.00,33.88
+199,Haven Buttermilk,Dairy & Eggs,Haven,77.00,51.20
+200,Saffron Buttermilk,Dairy & Eggs,Saffron,152.00,128.06
+201,Aster Rice,Staples,Aster,370.00,287.52
+202,Nova Rice,Staples,Nova,252.00,152.65
+203,River Rice,Staples,River,170.00,133.91
+204,Meadow Rice,Staples,Meadow,158.00,85.20
+205,Cedar Rice,Staples,Cedar,130.00,81.67
+206,Harvest Rice,Staples,Harvest,239.00,199.95
+207,Mosaic Rice,Staples,Mosaic,242.00,133.01
+208,Orchard Rice,Staples,Orchard,317.00,249.64
+209,Haven Rice,Staples,Haven,155.00,132.00
+210,Saffron Rice,Staples,Saffron,188.00,136.14
+211,Aster Atta,Staples,Aster,276.00,184.07
+212,Nova Atta,Staples,Nova,140.00,98.79
+213,River Atta,Staples,River,160.00,128.86
+214,Meadow Atta,Staples,Meadow,237.00,160.30
+215,Cedar Atta,Staples,Cedar,288.00,183.01
+216,Harvest Atta,Staples,Harvest,352.00,218.42
+217,Mosaic Atta,Staples,Mosaic,108.00,63.69
+218,Orchard Atta,Staples,Orchard,145.00,91.74
+219,Haven Atta,Staples,Haven,122.00,67.53
+220,Saffron Atta,Staples,Saffron,349.00,190.84
+221,Aster Dal,Staples,Aster,343.00,208.73
+222,Nova Dal,Staples,Nova,121.00,73.68
+223,River Dal,Staples,River,199.00,166.86
+224,Meadow Dal,Staples,Meadow,82.00,50.67
+225,Cedar Dal,Staples,Cedar,333.00,192.40
+226,Harvest Dal,Staples,Harvest,85.00,69.63
+227,Mosaic Dal,Staples,Mosaic,193.00,164.73
+228,Orchard Dal,Staples,Orchard,404.00,311.71
+229,Haven Dal,Staples,Haven,356.00,208.83
+230,Saffron Dal,Staples,Saffron,425.00,293.63
+231,Aster Sugar,Staples,Aster,282.00,210.58
+232,Nova Sugar,Staples,Nova,149.00,104.53
+233,River Sugar,Staples,River,152.00,102.75
+234,Meadow Sugar,Staples,Meadow,369.00,201.57
+235,Cedar Sugar,Staples,Cedar,99.00,78.52
+236,Harvest Sugar,Staples,Harvest,205.00,158.48
+237,Mosaic Sugar,Staples,Mosaic,200.00,150.26
+238,Orchard Sugar,Staples,Orchard,222.00,157.23
+239,Haven Sugar,Staples,Haven,321.00,268.56
+240,Saffron Sugar,Staples,Saffron,267.00,217.75
+241,Aster Salt,Staples,Aster,228.00,189.57
+242,Nova Salt,Staples,Nova,242.00,152.69
+243,River Salt,Staples,River,350.00,239.70
+244,Meadow Salt,Staples,Meadow,149.00,109.62
+245,Cedar Salt,Staples,Cedar,201.00,158.37
+246,Harvest Salt,Staples,Harvest,54.00,41.31
+247,Mosaic Salt,Staples,Mosaic,330.00,263.42
+248,Orchard Salt,Staples,Orchard,175.00,97.33
+249,Haven Salt,Staples,Haven,106.00,88.86
+250,Saffron Salt,Staples,Saffron,155.00,108.90
+251,Aster Poha,Staples,Aster,287.00,222.03
+252,Nova Poha,Staples,Nova,122.00,95.11
+253,River Poha,Staples,River,249.00,191.29
+254,Meadow Poha,Staples,Meadow,58.00,40.55
+255,Cedar Poha,Staples,Cedar,135.00,115.55
+256,Harvest Poha,Staples,Harvest,153.00,124.48
+257,Mosaic Poha,Staples,Mosaic,180.00,135.31
+258,Orchard Poha,Staples,Orchard,108.00,84.00
+259,Haven Poha,Staples,Haven,288.00,187.56
+260,Saffron Poha,Staples,Saffron,245.00,207.58
+261,Aster Oats,Staples,Aster,367.00,229.69
+262,Nova Oats,Staples,Nova,65.00,41.22
+263,River Oats,Staples,River,264.00,162.37
+264,Meadow Oats,Staples,Meadow,151.00,95.28
+265,Cedar Oats,Staples,Cedar,67.00,53.52
+266,Harvest Oats,Staples,Harvest,80.00,56.25
+267,Mosaic Oats,Staples,Mosaic,149.00,111.55
+268,Orchard Oats,Staples,Orchard,204.00,113.13
+269,Haven Oats,Staples,Haven,263.00,219.21
+270,Saffron Oats,Staples,Saffron,112.00,92.05
+271,Aster Besan,Staples,Aster,242.00,164.83
+272,Nova Besan,Staples,Nova,84.00,45.30
+273,River Besan,Staples,River,214.00,159.75
+274,Meadow Besan,Staples,Meadow,231.00,166.97
+275,Cedar Besan,Staples,Cedar,160.00,116.28
+276,Harvest Besan,Staples,Harvest,295.00,216.72
+277,Mosaic Besan,Staples,Mosaic,253.00,189.53
+278,Orchard Besan,Staples,Orchard,147.00,125.86
+279,Haven Besan,Staples,Haven,201.00,137.47
+280,Saffron Besan,Staples,Saffron,109.00,81.46
+281,Aster Suji,Staples,Aster,198.00,148.94
+282,Nova Suji,Staples,Nova,120.00,64.16
+283,River Suji,Staples,River,62.00,37.35
+284,Meadow Suji,Staples,Meadow,403.00,334.60
+285,Cedar Suji,Staples,Cedar,149.00,110.24
+286,Harvest Suji,Staples,Harvest,110.00,71.88
+287,Mosaic Suji,Staples,Mosaic,205.00,167.50
+288,Orchard Suji,Staples,Orchard,270.00,207.53
+289,Haven Suji,Staples,Haven,222.00,165.14
+290,Saffron Suji,Staples,Saffron,165.00,90.82
+291,Aster Cooking Oil,Staples,Aster,300.00,196.74
+292,Nova Cooking Oil,Staples,Nova,159.00,100.53
+293,River Cooking Oil,Staples,River,202.00,108.12
+294,Meadow Cooking Oil,Staples,Meadow,81.00,44.51
+295,Cedar Cooking Oil,Staples,Cedar,258.00,175.81
+296,Harvest Cooking Oil,Staples,Harvest,322.00,262.14
+297,Mosaic Cooking Oil,Staples,Mosaic,172.00,143.53
+298,Orchard Cooking Oil,Staples,Orchard,217.00,118.92
+299,Haven Cooking Oil,Staples,Haven,176.00,135.37
+300,Saffron Cooking Oil,Staples,Saffron,75.00,43.91
+301,Aster Chips,Snacks,Aster,113.00,62.15
+302,Nova Chips,Snacks,Nova,155.00,101.16
+303,River Chips,Snacks,River,73.00,59.62
+304,Meadow Chips,Snacks,Meadow,107.00,82.12
+305,Cedar Chips,Snacks,Cedar,73.00,61.30
+306,Harvest Chips,Snacks,Harvest,33.00,20.14
+307,Mosaic Chips,Snacks,Mosaic,118.00,76.01
+308,Orchard Chips,Snacks,Orchard,70.00,38.11
+309,Haven Chips,Snacks,Haven,159.00,90.97
+310,Saffron Chips,Snacks,Saffron,66.00,41.04
+311,Aster Cookies,Snacks,Aster,80.00,45.80
+312,Nova Cookies,Snacks,Nova,90.00,76.70
+313,River Cookies,Snacks,River,42.00,35.93
+314,Meadow Cookies,Snacks,Meadow,135.00,78.09
+315,Cedar Cookies,Snacks,Cedar,111.00,76.73
+316,Harvest Cookies,Snacks,Harvest,114.00,69.79
+317,Mosaic Cookies,Snacks,Mosaic,85.00,59.03
+318,Orchard Cookies,Snacks,Orchard,108.00,85.53
+319,Haven Cookies,Snacks,Haven,152.00,126.33
+320,Saffron Cookies,Snacks,Saffron,66.00,38.86
+321,Aster Namkeen,Snacks,Aster,81.00,54.13
+322,Nova Namkeen,Snacks,Nova,109.00,91.81
+323,River Namkeen,Snacks,River,50.00,31.47
+324,Meadow Namkeen,Snacks,Meadow,145.00,83.20
+325,Cedar Namkeen,Snacks,Cedar,137.00,83.91
+326,Harvest Namkeen,Snacks,Harvest,51.00,41.23
+327,Mosaic Namkeen,Snacks,Mosaic,98.00,55.14
+328,Orchard Namkeen,Snacks,Orchard,106.00,66.17
+329,Haven Namkeen,Snacks,Haven,157.00,110.65
+330,Saffron Namkeen,Snacks,Saffron,52.00,34.39
+331,Aster Crackers,Snacks,Aster,73.00,55.74
+332,Nova Crackers,Snacks,Nova,56.00,37.06
+333,River Crackers,Snacks,River,40.00,25.47
+334,Meadow Crackers,Snacks,Meadow,78.00,65.53
+335,Cedar Crackers,Snacks,Cedar,96.00,69.93
+336,Harvest Crackers,Snacks,Harvest,102.00,79.72
+337,Mosaic Crackers,Snacks,Mosaic,99.00,56.18
+338,Orchard Crackers,Snacks,Orchard,126.00,71.68
+339,Haven Crackers,Snacks,Haven,76.00,63.49
+340,Saffron Crackers,Snacks,Saffron,32.00,22.21
+341,Aster Popcorn,Snacks,Aster,120.00,97.89
+342,Nova Popcorn,Snacks,Nova,75.00,59.54
+343,River Popcorn,Snacks,River,94.00,62.51
+344,Meadow Popcorn,Snacks,Meadow,57.00,46.99
+345,Cedar Popcorn,Snacks,Cedar,61.00,50.51
+346,Harvest Popcorn,Snacks,Harvest,161.00,124.25
+347,Mosaic Popcorn,Snacks,Mosaic,74.00,43.70
+348,Orchard Popcorn,Snacks,Orchard,59.00,38.14
+349,Haven Popcorn,Snacks,Haven,47.00,37.21
+350,Saffron Popcorn,Snacks,Saffron,121.00,76.31
+351,Aster Chocolate,Snacks,Aster,88.00,72.51
+352,Nova Chocolate,Snacks,Nova,105.00,65.82
+353,River Chocolate,Snacks,River,75.00,46.04
+354,Meadow Chocolate,Snacks,Meadow,63.00,42.56
+355,Cedar Chocolate,Snacks,Cedar,97.00,82.86
+356,Harvest Chocolate,Snacks,Harvest,98.00,55.64
+357,Mosaic Chocolate,Snacks,Mosaic,81.00,43.22
+358,Orchard Chocolate,Snacks,Orchard,132.00,103.92
+359,Haven Chocolate,Snacks,Haven,42.00,24.71
+360,Saffron Chocolate,Snacks,Saffron,77.00,42.98
+361,Aster Nuts,Snacks,Aster,75.00,57.35
+362,Nova Nuts,Snacks,Nova,47.00,34.45
+363,River Nuts,Snacks,River,111.00,91.16
+364,Meadow Nuts,Snacks,Meadow,76.00,42.31
+365,Cedar Nuts,Snacks,Cedar,95.00,55.37
+366,Harvest Nuts,Snacks,Harvest,81.00,59.60
+367,Mosaic Nuts,Snacks,Mosaic,108.00,83.93
+368,Orchard Nuts,Snacks,Orchard,68.00,47.19
+369,Haven Nuts,Snacks,Haven,112.00,61.18
+370,Saffron Nuts,Snacks,Saffron,110.00,66.33
+371,Aster Trail Mix,Snacks,Aster,131.00,97.20
+372,Nova Trail Mix,Snacks,Nova,77.00,54.44
+373,River Trail Mix,Snacks,River,95.00,55.33
+374,Meadow Trail Mix,Snacks,Meadow,78.00,65.54
+375,Cedar Trail Mix,Snacks,Cedar,146.00,90.52
+376,Harvest Trail Mix,Snacks,Harvest,80.00,61.69
+377,Mosaic Trail Mix,Snacks,Mosaic,93.00,70.25
+378,Orchard Trail Mix,Snacks,Orchard,119.00,88.92
+379,Haven Trail Mix,Snacks,Haven,88.00,74.68
+380,Saffron Trail Mix,Snacks,Saffron,62.00,42.95
+381,Aster Wafer,Snacks,Aster,59.00,45.39
+382,Nova Wafer,Snacks,Nova,101.00,75.56
+383,River Wafer,Snacks,River,89.00,71.31
+384,Meadow Wafer,Snacks,Meadow,86.00,46.59
+385,Cedar Wafer,Snacks,Cedar,125.00,83.89
+386,Harvest Wafer,Snacks,Harvest,128.00,77.64
+387,Mosaic Wafer,Snacks,Mosaic,166.00,107.54
+388,Orchard Wafer,Snacks,Orchard,90.00,69.38
+389,Haven Wafer,Snacks,Haven,37.00,28.89
+390,Saffron Wafer,Snacks,Saffron,56.00,40.46
+391,Aster Pretzels,Snacks,Aster,47.00,35.02
+392,Nova Pretzels,Snacks,Nova,105.00,74.21
+393,River Pretzels,Snacks,River,72.00,61.79
+394,Meadow Pretzels,Snacks,Meadow,114.00,66.61
+395,Cedar Pretzels,Snacks,Cedar,30.00,20.75
+396,Harvest Pretzels,Snacks,Harvest,98.00,76.60
+397,Mosaic Pretzels,Snacks,Mosaic,143.00,93.89
+398,Orchard Pretzels,Snacks,Orchard,91.00,58.55
+399,Haven Pretzels,Snacks,Haven,116.00,79.69
+400,Saffron Pretzels,Snacks,Saffron,44.00,29.69
+401,Aster Juice,Beverages,Aster,52.00,32.84
+402,Nova Juice,Beverages,Nova,64.00,34.40
+403,River Juice,Beverages,River,111.00,67.64
+404,Meadow Juice,Beverages,Meadow,96.00,65.06
+405,Cedar Juice,Beverages,Cedar,68.00,51.41
+406,Harvest Juice,Beverages,Harvest,70.00,55.44
+407,Mosaic Juice,Beverages,Mosaic,66.00,43.70
+408,Orchard Juice,Beverages,Orchard,62.00,39.32
+409,Haven Juice,Beverages,Haven,109.00,92.15
+410,Saffron Juice,Beverages,Saffron,120.00,90.08
+411,Aster Soda,Beverages,Aster,79.00,49.43
+412,Nova Soda,Beverages,Nova,53.00,38.20
+413,River Soda,Beverages,River,32.00,25.93
+414,Meadow Soda,Beverages,Meadow,112.00,65.96
+415,Cedar Soda,Beverages,Cedar,44.00,29.06
+416,Harvest Soda,Beverages,Harvest,74.00,42.87
+417,Mosaic Soda,Beverages,Mosaic,83.00,70.06
+418,Orchard Soda,Beverages,Orchard,124.00,93.36
+419,Haven Soda,Beverages,Haven,84.00,71.97
+420,Saffron Soda,Beverages,Saffron,53.00,30.26
+421,Aster Water,Beverages,Aster,42.00,22.73
+422,Nova Water,Beverages,Nova,48.00,28.17
+423,River Water,Beverages,River,60.00,35.34
+424,Meadow Water,Beverages,Meadow,46.00,37.27
+425,Cedar Water,Beverages,Cedar,124.00,97.88
+426,Harvest Water,Beverages,Harvest,25.00,14.75
+427,Mosaic Water,Beverages,Mosaic,94.00,79.05
+428,Orchard Water,Beverages,Orchard,123.00,67.09
+429,Haven Water,Beverages,Haven,48.00,41.24
+430,Saffron Water,Beverages,Saffron,109.00,77.29
+431,Aster Tea,Beverages,Aster,79.00,54.68
+432,Nova Tea,Beverages,Nova,96.00,57.71
+433,River Tea,Beverages,River,108.00,67.62
+434,Meadow Tea,Beverages,Meadow,67.00,51.23
+435,Cedar Tea,Beverages,Cedar,70.00,43.11
+436,Harvest Tea,Beverages,Harvest,57.00,44.30
+437,Mosaic Tea,Beverages,Mosaic,41.00,26.32
+438,Orchard Tea,Beverages,Orchard,56.00,37.83
+439,Haven Tea,Beverages,Haven,49.00,31.84
+440,Saffron Tea,Beverages,Saffron,121.00,89.77
+441,Aster Coffee,Beverages,Aster,100.00,64.88
+442,Nova Coffee,Beverages,Nova,60.00,38.33
+443,River Coffee,Beverages,River,105.00,88.22
+444,Meadow Coffee,Beverages,Meadow,46.00,36.49
+445,Cedar Coffee,Beverages,Cedar,58.00,48.61
+446,Harvest Coffee,Beverages,Harvest,112.00,91.00
+447,Mosaic Coffee,Beverages,Mosaic,79.00,60.24
+448,Orchard Coffee,Beverages,Orchard,77.00,50.61
+449,Haven Coffee,Beverages,Haven,100.00,53.73
+450,Saffron Coffee,Beverages,Saffron,67.00,53.39
+451,Aster Iced Tea,Beverages,Aster,88.00,50.05
+452,Nova Iced Tea,Beverages,Nova,129.00,101.58
+453,River Iced Tea,Beverages,River,54.00,31.95
+454,Meadow Iced Tea,Beverages,Meadow,59.00,32.25
+455,Cedar Iced Tea,Beverages,Cedar,55.00,29.76
+456,Harvest Iced Tea,Beverages,Harvest,51.00,40.28
+457,Mosaic Iced Tea,Beverages,Mosaic,78.00,66.82
+458,Orchard Iced Tea,Beverages,Orchard,71.00,45.26
+459,Haven Iced Tea,Beverages,Haven,96.00,70.56
+460,Saffron Iced Tea,Beverages,Saffron,107.00,79.89
+461,Aster Lemonade,Beverages,Aster,148.00,118.55
+462,Nova Lemonade,Beverages,Nova,61.00,43.24
+463,River Lemonade,Beverages,River,57.00,43.75
+464,Meadow Lemonade,Beverages,Meadow,116.00,76.01
+465,Cedar Lemonade,Beverages,Cedar,87.00,74.46
+466,Harvest Lemonade,Beverages,Harvest,62.00,48.65
+467,Mosaic Lemonade,Beverages,Mosaic,55.00,36.29
+468,Orchard Lemonade,Beverages,Orchard,32.00,23.92
+469,Haven Lemonade,Beverages,Haven,64.00,36.56
+470,Saffron Lemonade,Beverages,Saffron,121.00,76.30
+471,Aster Energy Drink,Beverages,Aster,116.00,78.90
+472,Nova Energy Drink,Beverages,Nova,101.00,78.49
+473,River Energy Drink,Beverages,River,59.00,33.07
+474,Meadow Energy Drink,Beverages,Meadow,99.00,84.42
+475,Cedar Energy Drink,Beverages,Cedar,87.00,50.80
+476,Harvest Energy Drink,Beverages,Harvest,51.00,32.65
+477,Mosaic Energy Drink,Beverages,Mosaic,65.00,41.65
+478,Orchard Energy Drink,Beverages,Orchard,107.00,80.30
+479,Haven Energy Drink,Beverages,Haven,97.00,78.03
+480,Saffron Energy Drink,Beverages,Saffron,53.00,30.18
+481,Aster Coconut Water,Beverages,Aster,43.00,26.12
+482,Nova Coconut Water,Beverages,Nova,58.00,38.92
+483,River Coconut Water,Beverages,River,108.00,87.68
+484,Meadow Coconut Water,Beverages,Meadow,92.00,54.53
+485,Cedar Coconut Water,Beverages,Cedar,134.00,76.28
+486,Harvest Coconut Water,Beverages,Harvest,80.00,64.65
+487,Mosaic Coconut Water,Beverages,Mosaic,124.00,78.51
+488,Orchard Coconut Water,Beverages,Orchard,77.00,52.17
+489,Haven Coconut Water,Beverages,Haven,71.00,37.71
+490,Saffron Coconut Water,Beverages,Saffron,134.00,81.65
+491,Aster Milkshake,Beverages,Aster,125.00,66.75
+492,Nova Milkshake,Beverages,Nova,65.00,34.62
+493,River Milkshake,Beverages,River,106.00,81.21
+494,Meadow Milkshake,Beverages,Meadow,111.00,82.03
+495,Cedar Milkshake,Beverages,Cedar,99.00,84.44
+496,Harvest Milkshake,Beverages,Harvest,51.00,37.82
+497,Mosaic Milkshake,Beverages,Mosaic,50.00,33.65
+498,Orchard Milkshake,Beverages,Orchard,82.00,50.09
+499,Haven Milkshake,Beverages,Haven,107.00,71.36
+500,Saffron Milkshake,Beverages,Saffron,97.00,67.71
+501,Aster Soap,Personal Care,Aster,110.00,71.28
+502,Nova Soap,Personal Care,Nova,189.00,124.02
+503,River Soap,Personal Care,River,177.00,104.79
+504,Meadow Soap,Personal Care,Meadow,151.00,115.52
+505,Cedar Soap,Personal Care,Cedar,189.00,151.81
+506,Harvest Soap,Personal Care,Harvest,266.00,182.32
+507,Mosaic Soap,Personal Care,Mosaic,66.00,38.37
+508,Orchard Soap,Personal Care,Orchard,197.00,110.30
+509,Haven Soap,Personal Care,Haven,175.00,116.33
+510,Saffron Soap,Personal Care,Saffron,61.00,41.97
+511,Aster Shampoo,Personal Care,Aster,205.00,131.93
+512,Nova Shampoo,Personal Care,Nova,288.00,238.42
+513,River Shampoo,Personal Care,River,218.00,158.88
+514,Meadow Shampoo,Personal Care,Meadow,184.00,156.79
+515,Cedar Shampoo,Personal Care,Cedar,186.00,150.71
+516,Harvest Shampoo,Personal Care,Harvest,224.00,163.79
+517,Mosaic Shampoo,Personal Care,Mosaic,135.00,90.47
+518,Orchard Shampoo,Personal Care,Orchard,145.00,96.62
+519,Haven Shampoo,Personal Care,Haven,131.00,100.40
+520,Saffron Shampoo,Personal Care,Saffron,132.00,101.76
+521,Aster Toothpaste,Personal Care,Aster,169.00,108.22
+522,Nova Toothpaste,Personal Care,Nova,230.00,162.08
+523,River Toothpaste,Personal Care,River,210.00,152.49
+524,Meadow Toothpaste,Personal Care,Meadow,244.00,135.76
+525,Cedar Toothpaste,Personal Care,Cedar,98.00,80.37
+526,Harvest Toothpaste,Personal Care,Harvest,157.00,117.79
+527,Mosaic Toothpaste,Personal Care,Mosaic,157.00,123.37
+528,Orchard Toothpaste,Personal Care,Orchard,118.00,64.55
+529,Haven Toothpaste,Personal Care,Haven,252.00,160.78
+530,Saffron Toothpaste,Personal Care,Saffron,228.00,149.69
+531,Aster Face Wash,Personal Care,Aster,93.00,56.78
+532,Nova Face Wash,Personal Care,Nova,259.00,215.19
+533,River Face Wash,Personal Care,River,104.00,57.12
+534,Meadow Face Wash,Personal Care,Meadow,104.00,73.85
+535,Cedar Face Wash,Personal Care,Cedar,188.00,117.12
+536,Harvest Face Wash,Personal Care,Harvest,225.00,159.27
+537,Mosaic Face Wash,Personal Care,Mosaic,156.00,111.75
+538,Orchard Face Wash,Personal Care,Orchard,241.00,160.42
+539,Haven Face Wash,Personal Care,Haven,124.00,103.57
+540,Saffron Face Wash,Personal Care,Saffron,162.00,134.82
+541,Aster Hand Wash,Personal Care,Aster,88.00,52.62
+542,Nova Hand Wash,Personal Care,Nova,133.00,101.54
+543,River Hand Wash,Personal Care,River,128.00,76.08
+544,Meadow Hand Wash,Personal Care,Meadow,167.00,110.66
+545,Cedar Hand Wash,Personal Care,Cedar,150.00,110.96
+546,Harvest Hand Wash,Personal Care,Harvest,256.00,200.99
+547,Mosaic Hand Wash,Personal Care,Mosaic,246.00,192.07
+548,Orchard Hand Wash,Personal Care,Orchard,156.00,103.21
+549,Haven Hand Wash,Personal Care,Haven,99.00,84.44
+550,Saffron Hand Wash,Personal Care,Saffron,126.00,86.06
+551,Aster Lotion,Personal Care,Aster,287.00,245.37
+552,Nova Lotion,Personal Care,Nova,93.00,67.62
+553,River Lotion,Personal Care,River,151.00,127.20
+554,Meadow Lotion,Personal Care,Meadow,271.00,157.70
+555,Cedar Lotion,Personal Care,Cedar,121.00,67.36
+556,Harvest Lotion,Personal Care,Harvest,137.00,88.56
+557,Mosaic Lotion,Personal Care,Mosaic,189.00,112.41
+558,Orchard Lotion,Personal Care,Orchard,163.00,120.21
+559,Haven Lotion,Personal Care,Haven,154.00,95.24
+560,Saffron Lotion,Personal Care,Saffron,199.00,133.85
+561,Aster Hair Oil,Personal Care,Aster,119.00,98.80
+562,Nova Hair Oil,Personal Care,Nova,225.00,167.67
+563,River Hair Oil,Personal Care,River,119.00,76.89
+564,Meadow Hair Oil,Personal Care,Meadow,186.00,122.31
+565,Cedar Hair Oil,Personal Care,Cedar,133.00,86.88
+566,Harvest Hair Oil,Personal Care,Harvest,82.00,55.76
+567,Mosaic Hair Oil,Personal Care,Mosaic,220.00,119.24
+568,Orchard Hair Oil,Personal Care,Orchard,291.00,209.53
+569,Haven Hair Oil,Personal Care,Haven,246.00,188.75
+570,Saffron Hair Oil,Personal Care,Saffron,227.00,138.36
+571,Aster Deodorant,Personal Care,Aster,123.00,90.77
+572,Nova Deodorant,Personal Care,Nova,88.00,55.57
+573,River Deodorant,Personal Care,River,117.00,95.54
+574,Meadow Deodorant,Personal Care,Meadow,161.00,89.50
+575,Cedar Deodorant,Personal Care,Cedar,61.00,49.27
+576,Harvest Deodorant,Personal Care,Harvest,148.00,92.81
+577,Mosaic Deodorant,Personal Care,Mosaic,91.00,70.47
+578,Orchard Deodorant,Personal Care,Orchard,188.00,151.29
+579,Haven Deodorant,Personal Care,Haven,175.00,96.99
+580,Saffron Deodorant,Personal Care,Saffron,245.00,175.59
+581,Aster Sanitizer,Personal Care,Aster,206.00,155.64
+582,Nova Sanitizer,Personal Care,Nova,169.00,98.79
+583,River Sanitizer,Personal Care,River,63.00,41.96
+584,Meadow Sanitizer,Personal Care,Meadow,159.00,105.44
+585,Cedar Sanitizer,Personal Care,Cedar,148.00,103.11
+586,Harvest Sanitizer,Personal Care,Harvest,170.00,97.41
+587,Mosaic Sanitizer,Personal Care,Mosaic,174.00,105.39
+588,Orchard Sanitizer,Personal Care,Orchard,108.00,73.43
+589,Haven Sanitizer,Personal Care,Haven,166.00,132.47
+590,Saffron Sanitizer,Personal Care,Saffron,230.00,194.11
+591,Aster Body Wash,Personal Care,Aster,287.00,225.47
+592,Nova Body Wash,Personal Care,Nova,164.00,140.61
+593,River Body Wash,Personal Care,River,117.00,88.95
+594,Meadow Body Wash,Personal Care,Meadow,229.00,185.92
+595,Cedar Body Wash,Personal Care,Cedar,117.00,67.22
+596,Harvest Body Wash,Personal Care,Harvest,226.00,155.03
+597,Mosaic Body Wash,Personal Care,Mosaic,231.00,196.98
+598,Orchard Body Wash,Personal Care,Orchard,118.00,85.92
+599,Haven Body Wash,Personal Care,Haven,76.00,40.54
+600,Saffron Body Wash,Personal Care,Saffron,151.00,95.40
+601,Aster Detergent,Home Care,Aster,74.00,42.22
+602,Nova Detergent,Home Care,Nova,178.00,98.34
+603,River Detergent,Home Care,River,99.00,82.71
+604,Meadow Detergent,Home Care,Meadow,203.00,139.94
+605,Cedar Detergent,Home Care,Cedar,167.00,140.45
+606,Harvest Detergent,Home Care,Harvest,159.00,109.94
+607,Mosaic Detergent,Home Care,Mosaic,124.00,105.82
+608,Orchard Detergent,Home Care,Orchard,68.00,36.54
+609,Haven Detergent,Home Care,Haven,159.00,112.88
+610,Saffron Detergent,Home Care,Saffron,176.00,125.30
+611,Aster Dishwash,Home Care,Aster,203.00,148.78
+612,Nova Dishwash,Home Care,Nova,47.00,33.83
+613,River Dishwash,Home Care,River,115.00,65.26
+614,Meadow Dishwash,Home Care,Meadow,169.00,92.60
+615,Cedar Dishwash,Home Care,Cedar,143.00,77.62
+616,Harvest Dishwash,Home Care,Harvest,43.00,26.37
+617,Mosaic Dishwash,Home Care,Mosaic,159.00,90.21
+618,Orchard Dishwash,Home Care,Orchard,121.00,90.85
+619,Haven Dishwash,Home Care,Haven,131.00,102.94
+620,Saffron Dishwash,Home Care,Saffron,154.00,99.11
+621,Aster Floor Cleaner,Home Care,Aster,74.00,47.38
+622,Nova Floor Cleaner,Home Care,Nova,106.00,88.93
+623,River Floor Cleaner,Home Care,River,116.00,97.40
+624,Meadow Floor Cleaner,Home Care,Meadow,117.00,93.94
+625,Cedar Floor Cleaner,Home Care,Cedar,157.00,91.23
+626,Harvest Floor Cleaner,Home Care,Harvest,105.00,73.95
+627,Mosaic Floor Cleaner,Home Care,Mosaic,56.00,41.43
+628,Orchard Floor Cleaner,Home Care,Orchard,117.00,87.18
+629,Haven Floor Cleaner,Home Care,Haven,163.00,95.50
+630,Saffron Floor Cleaner,Home Care,Saffron,179.00,143.39
+631,Aster Toilet Cleaner,Home Care,Aster,83.00,63.57
+632,Nova Toilet Cleaner,Home Care,Nova,175.00,128.55
+633,River Toilet Cleaner,Home Care,River,179.00,98.73
+634,Meadow Toilet Cleaner,Home Care,Meadow,93.00,54.02
+635,Cedar Toilet Cleaner,Home Care,Cedar,130.00,109.08
+636,Harvest Toilet Cleaner,Home Care,Harvest,102.00,83.11
+637,Mosaic Toilet Cleaner,Home Care,Mosaic,56.00,36.65
+638,Orchard Toilet Cleaner,Home Care,Orchard,170.00,96.57
+639,Haven Toilet Cleaner,Home Care,Haven,189.00,101.57
+640,Saffron Toilet Cleaner,Home Care,Saffron,213.00,122.60
+641,Aster Tissues,Home Care,Aster,87.00,64.59
+642,Nova Tissues,Home Care,Nova,110.00,70.29
+643,River Tissues,Home Care,River,122.00,68.48
+644,Meadow Tissues,Home Care,Meadow,143.00,96.15
+645,Cedar Tissues,Home Care,Cedar,149.00,106.91
+646,Harvest Tissues,Home Care,Harvest,75.00,45.06
+647,Mosaic Tissues,Home Care,Mosaic,176.00,148.56
+648,Orchard Tissues,Home Care,Orchard,78.00,64.83
+649,Haven Tissues,Home Care,Haven,92.00,69.62
+650,Saffron Tissues,Home Care,Saffron,198.00,170.21
+651,Aster Garbage Bags,Home Care,Aster,99.00,64.56
+652,Nova Garbage Bags,Home Care,Nova,114.00,68.92
+653,River Garbage Bags,Home Care,River,72.00,42.90
+654,Meadow Garbage Bags,Home Care,Meadow,142.00,87.59
+655,Cedar Garbage Bags,Home Care,Cedar,188.00,134.75
+656,Harvest Garbage Bags,Home Care,Harvest,185.00,140.25
+657,Mosaic Garbage Bags,Home Care,Mosaic,50.00,39.79
+658,Orchard Garbage Bags,Home Care,Orchard,172.00,145.48
+659,Haven Garbage Bags,Home Care,Haven,187.00,152.85
+660,Saffron Garbage Bags,Home Care,Saffron,101.00,54.53
+661,Aster Scrub Pads,Home Care,Aster,103.00,60.68
+662,Nova Scrub Pads,Home Care,Nova,99.00,60.19
+663,River Scrub Pads,Home Care,River,192.00,117.62
+664,Meadow Scrub Pads,Home Care,Meadow,52.00,40.19
+665,Cedar Scrub Pads,Home Care,Cedar,198.00,154.00
+666,Harvest Scrub Pads,Home Care,Harvest,134.00,93.26
+667,Mosaic Scrub Pads,Home Care,Mosaic,169.00,120.78
+668,Orchard Scrub Pads,Home Care,Orchard,129.00,76.39
+669,Haven Scrub Pads,Home Care,Haven,51.00,43.18
+670,Saffron Scrub Pads,Home Care,Saffron,109.00,84.40
+671,Aster Glass Cleaner,Home Care,Aster,99.00,82.29
+672,Nova Glass Cleaner,Home Care,Nova,194.00,151.81
+673,River Glass Cleaner,Home Care,River,103.00,69.89
+674,Meadow Glass Cleaner,Home Care,Meadow,40.00,22.65
+675,Cedar Glass Cleaner,Home Care,Cedar,222.00,153.54
+676,Harvest Glass Cleaner,Home Care,Harvest,163.00,90.50
+677,Mosaic Glass Cleaner,Home Care,Mosaic,231.00,179.17
+678,Orchard Glass Cleaner,Home Care,Orchard,93.00,78.81
+679,Haven Glass Cleaner,Home Care,Haven,131.00,103.08
+680,Saffron Glass Cleaner,Home Care,Saffron,182.00,116.71
+681,Aster Laundry Bar,Home Care,Aster,107.00,91.67
+682,Nova Laundry Bar,Home Care,Nova,160.00,106.21
+683,River Laundry Bar,Home Care,River,204.00,125.45
+684,Meadow Laundry Bar,Home Care,Meadow,45.00,29.32
+685,Cedar Laundry Bar,Home Care,Cedar,115.00,78.61
+686,Harvest Laundry Bar,Home Care,Harvest,130.00,106.88
+687,Mosaic Laundry Bar,Home Care,Mosaic,156.00,102.65
+688,Orchard Laundry Bar,Home Care,Orchard,215.00,167.36
+689,Haven Laundry Bar,Home Care,Haven,246.00,191.84
+690,Saffron Laundry Bar,Home Care,Saffron,85.00,71.68
+691,Aster Air Freshener,Home Care,Aster,223.00,158.21
+692,Nova Air Freshener,Home Care,Nova,103.00,83.42
+693,River Air Freshener,Home Care,River,226.00,135.57
+694,Meadow Air Freshener,Home Care,Meadow,126.00,72.75
+695,Cedar Air Freshener,Home Care,Cedar,98.00,82.86
+696,Harvest Air Freshener,Home Care,Harvest,106.00,78.72
+697,Mosaic Air Freshener,Home Care,Mosaic,122.00,86.55
+698,Orchard Air Freshener,Home Care,Orchard,126.00,85.45
+699,Haven Air Freshener,Home Care,Haven,100.00,85.42
+700,Saffron Air Freshener,Home Care,Saffron,162.00,126.89
+701,Aster Peas,Frozen Foods,Aster,222.00,118.30
+702,Nova Peas,Frozen Foods,Nova,237.00,165.25
+703,River Peas,Frozen Foods,River,215.00,134.00
+704,Meadow Peas,Frozen Foods,Meadow,150.00,108.90
+705,Cedar Peas,Frozen Foods,Cedar,161.00,105.02
+706,Harvest Peas,Frozen Foods,Harvest,287.00,213.83
+707,Mosaic Peas,Frozen Foods,Mosaic,84.00,53.80
+708,Orchard Peas,Frozen Foods,Orchard,139.00,114.12
+709,Haven Peas,Frozen Foods,Haven,275.00,224.30
+710,Saffron Peas,Frozen Foods,Saffron,262.00,176.24
+711,Aster Corn,Frozen Foods,Aster,155.00,84.66
+712,Nova Corn,Frozen Foods,Nova,175.00,117.89
+713,River Corn,Frozen Foods,River,264.00,161.28
+714,Meadow Corn,Frozen Foods,Meadow,208.00,145.45
+715,Cedar Corn,Frozen Foods,Cedar,203.00,133.60
+716,Harvest Corn,Frozen Foods,Harvest,107.00,57.67
+717,Mosaic Corn,Frozen Foods,Mosaic,180.00,97.57
+718,Orchard Corn,Frozen Foods,Orchard,290.00,190.78
+719,Haven Corn,Frozen Foods,Haven,149.00,121.08
+720,Saffron Corn,Frozen Foods,Saffron,109.00,66.79
+721,Aster Fries,Frozen Foods,Aster,75.00,58.81
+722,Nova Fries,Frozen Foods,Nova,242.00,182.42
+723,River Fries,Frozen Foods,River,163.00,121.74
+724,Meadow Fries,Frozen Foods,Meadow,196.00,152.81
+725,Cedar Fries,Frozen Foods,Cedar,104.00,64.61
+726,Harvest Fries,Frozen Foods,Harvest,184.00,127.36
+727,Mosaic Fries,Frozen Foods,Mosaic,174.00,123.90
+728,Orchard Fries,Frozen Foods,Orchard,186.00,101.32
+729,Haven Fries,Frozen Foods,Haven,283.00,187.03
+730,Saffron Fries,Frozen Foods,Saffron,175.00,128.17
+731,Aster Mixed Vegetables,Frozen Foods,Aster,146.00,100.94
+732,Nova Mixed Vegetables,Frozen Foods,Nova,171.00,137.47
+733,River Mixed Vegetables,Frozen Foods,River,193.00,138.14
+734,Meadow Mixed Vegetables,Frozen Foods,Meadow,120.00,90.10
+735,Cedar Mixed Vegetables,Frozen Foods,Cedar,175.00,122.55
+736,Harvest Mixed Vegetables,Frozen Foods,Harvest,109.00,58.91
+737,Mosaic Mixed Vegetables,Frozen Foods,Mosaic,144.00,83.51
+738,Orchard Mixed Vegetables,Frozen Foods,Orchard,165.00,139.53
+739,Haven Mixed Vegetables,Frozen Foods,Haven,259.00,157.24
+740,Saffron Mixed Vegetables,Frozen Foods,Saffron,119.00,84.75
+741,Aster Paratha,Frozen Foods,Aster,209.00,132.55
+742,Nova Paratha,Frozen Foods,Nova,154.00,122.74
+743,River Paratha,Frozen Foods,River,183.00,149.75
+744,Meadow Paratha,Frozen Foods,Meadow,270.00,143.62
+745,Cedar Paratha,Frozen Foods,Cedar,153.00,84.80
+746,Harvest Paratha,Frozen Foods,Harvest,185.00,144.68
+747,Mosaic Paratha,Frozen Foods,Mosaic,176.00,148.97
+748,Orchard Paratha,Frozen Foods,Orchard,171.00,114.88
+749,Haven Paratha,Frozen Foods,Haven,200.00,144.39
+750,Saffron Paratha,Frozen Foods,Saffron,134.00,113.28
+751,Aster Nuggets,Frozen Foods,Aster,99.00,53.75
+752,Nova Nuggets,Frozen Foods,Nova,139.00,78.58
+753,River Nuggets,Frozen Foods,River,172.00,94.27
+754,Meadow Nuggets,Frozen Foods,Meadow,214.00,162.58
+755,Cedar Nuggets,Frozen Foods,Cedar,222.00,121.94
+756,Harvest Nuggets,Frozen Foods,Harvest,126.00,83.88
+757,Mosaic Nuggets,Frozen Foods,Mosaic,149.00,115.19
+758,Orchard Nuggets,Frozen Foods,Orchard,148.00,107.46
+759,Haven Nuggets,Frozen Foods,Haven,244.00,193.99
+760,Saffron Nuggets,Frozen Foods,Saffron,101.00,70.58
+761,Aster Ice Cream,Frozen Foods,Aster,278.00,177.11
+762,Nova Ice Cream,Frozen Foods,Nova,205.00,141.61
+763,River Ice Cream,Frozen Foods,River,238.00,201.60
+764,Meadow Ice Cream,Frozen Foods,Meadow,190.00,120.25
+765,Cedar Ice Cream,Frozen Foods,Cedar,150.00,112.29
+766,Harvest Ice Cream,Frozen Foods,Harvest,188.00,111.91
+767,Mosaic Ice Cream,Frozen Foods,Mosaic,264.00,156.18
+768,Orchard Ice Cream,Frozen Foods,Orchard,126.00,75.65
+769,Haven Ice Cream,Frozen Foods,Haven,287.00,172.41
+770,Saffron Ice Cream,Frozen Foods,Saffron,166.00,97.71
+771,Aster Momos,Frozen Foods,Aster,127.00,70.21
+772,Nova Momos,Frozen Foods,Nova,183.00,110.35
+773,River Momos,Frozen Foods,River,196.00,142.66
+774,Meadow Momos,Frozen Foods,Meadow,125.00,96.35
+775,Cedar Momos,Frozen Foods,Cedar,128.00,98.88
+776,Harvest Momos,Frozen Foods,Harvest,313.00,265.90
+777,Mosaic Momos,Frozen Foods,Mosaic,195.00,142.16
+778,Orchard Momos,Frozen Foods,Orchard,239.00,131.30
+779,Haven Momos,Frozen Foods,Haven,196.00,135.90
+780,Saffron Momos,Frozen Foods,Saffron,138.00,91.35
+781,Aster Pizza,Frozen Foods,Aster,123.00,102.68
+782,Nova Pizza,Frozen Foods,Nova,155.00,111.27
+783,River Pizza,Frozen Foods,River,194.00,111.95
+784,Meadow Pizza,Frozen Foods,Meadow,132.00,84.11
+785,Cedar Pizza,Frozen Foods,Cedar,107.00,90.37
+786,Harvest Pizza,Frozen Foods,Harvest,221.00,124.24
+787,Mosaic Pizza,Frozen Foods,Mosaic,158.00,94.83
+788,Orchard Pizza,Frozen Foods,Orchard,250.00,189.18
+789,Haven Pizza,Frozen Foods,Haven,219.00,121.86
+790,Saffron Pizza,Frozen Foods,Saffron,235.00,184.69
+791,Aster Spring Rolls,Frozen Foods,Aster,204.00,117.83
+792,Nova Spring Rolls,Frozen Foods,Nova,131.00,75.23
+793,River Spring Rolls,Frozen Foods,River,199.00,123.05
+794,Meadow Spring Rolls,Frozen Foods,Meadow,177.00,109.30
+795,Cedar Spring Rolls,Frozen Foods,Cedar,174.00,104.54
+796,Harvest Spring Rolls,Frozen Foods,Harvest,128.00,87.75
+797,Mosaic Spring Rolls,Frozen Foods,Mosaic,182.00,127.54
+798,Orchard Spring Rolls,Frozen Foods,Orchard,128.00,80.12
+799,Haven Spring Rolls,Frozen Foods,Haven,91.00,56.15
+800,Saffron Spring Rolls,Frozen Foods,Saffron,159.00,93.29
+801,Aster Bread,Bakery,Aster,89.00,59.41
+802,Nova Bread,Bakery,Nova,136.00,111.56
+803,River Bread,Bakery,River,81.00,48.56
+804,Meadow Bread,Bakery,Meadow,82.00,49.50
+805,Cedar Bread,Bakery,Cedar,129.00,87.61
+806,Harvest Bread,Bakery,Harvest,115.00,61.79
+807,Mosaic Bread,Bakery,Mosaic,67.00,45.17
+808,Orchard Bread,Bakery,Orchard,55.00,34.62
+809,Haven Bread,Bakery,Haven,118.00,94.58
+810,Saffron Bread,Bakery,Saffron,79.00,58.46
+811,Aster Buns,Bakery,Aster,89.00,67.07
+812,Nova Buns,Bakery,Nova,109.00,71.16
+813,River Buns,Bakery,River,112.00,92.18
+814,Meadow Buns,Bakery,Meadow,45.00,25.27
+815,Cedar Buns,Bakery,Cedar,75.00,47.58
+816,Harvest Buns,Bakery,Harvest,63.00,41.28
+817,Mosaic Buns,Bakery,Mosaic,77.00,49.25
+818,Orchard Buns,Bakery,Orchard,117.00,66.14
+819,Haven Buns,Bakery,Haven,57.00,45.33
+820,Saffron Buns,Bakery,Saffron,149.00,123.18
+821,Aster Pav,Bakery,Aster,125.00,81.18
+822,Nova Pav,Bakery,Nova,50.00,36.06
+823,River Pav,Bakery,River,61.00,46.07
+824,Meadow Pav,Bakery,Meadow,106.00,79.23
+825,Cedar Pav,Bakery,Cedar,107.00,88.09
+826,Harvest Pav,Bakery,Harvest,62.00,49.69
+827,Mosaic Pav,Bakery,Mosaic,141.00,111.85
+828,Orchard Pav,Bakery,Orchard,75.00,49.01
+829,Haven Pav,Bakery,Haven,117.00,88.20
+830,Saffron Pav,Bakery,Saffron,66.00,39.41
+831,Aster Rusk,Bakery,Aster,72.00,55.96
+832,Nova Rusk,Bakery,Nova,45.00,35.92
+833,River Rusk,Bakery,River,86.00,52.92
+834,Meadow Rusk,Bakery,Meadow,93.00,58.01
+835,Cedar Rusk,Bakery,Cedar,63.00,51.29
+836,Harvest Rusk,Bakery,Harvest,118.00,79.61
+837,Mosaic Rusk,Bakery,Mosaic,61.00,33.40
+838,Orchard Rusk,Bakery,Orchard,70.00,46.07
+839,Haven Rusk,Bakery,Haven,54.00,39.65
+840,Saffron Rusk,Bakery,Saffron,83.00,48.55
+841,Aster Muffins,Bakery,Aster,136.00,75.29
+842,Nova Muffins,Bakery,Nova,99.00,69.13
+843,River Muffins,Bakery,River,93.00,62.67
+844,Meadow Muffins,Bakery,Meadow,63.00,33.59
+845,Cedar Muffins,Bakery,Cedar,35.00,19.77
+846,Harvest Muffins,Bakery,Harvest,80.00,43.26
+847,Mosaic Muffins,Bakery,Mosaic,47.00,35.33
+848,Orchard Muffins,Bakery,Orchard,104.00,78.49
+849,Haven Muffins,Bakery,Haven,62.00,51.28
+850,Saffron Muffins,Bakery,Saffron,64.00,38.43
+851,Aster Cake,Bakery,Aster,120.00,101.73
+852,Nova Cake,Bakery,Nova,93.00,53.34
+853,River Cake,Bakery,River,135.00,73.34
+854,Meadow Cake,Bakery,Meadow,86.00,56.74
+855,Cedar Cake,Bakery,Cedar,92.00,72.14
+856,Harvest Cake,Bakery,Harvest,66.00,56.15
+857,Mosaic Cake,Bakery,Mosaic,96.00,51.04
+858,Orchard Cake,Bakery,Orchard,70.00,37.83
+859,Haven Cake,Bakery,Haven,70.00,58.00
+860,Saffron Cake,Bakery,Saffron,124.00,67.21
+861,Aster Croissant,Bakery,Aster,63.00,37.41
+862,Nova Croissant,Bakery,Nova,37.00,26.71
+863,River Croissant,Bakery,River,114.00,85.15
+864,Meadow Croissant,Bakery,Meadow,94.00,62.35
+865,Cedar Croissant,Bakery,Cedar,44.00,29.92
+866,Harvest Croissant,Bakery,Harvest,56.00,42.14
+867,Mosaic Croissant,Bakery,Mosaic,132.00,74.16
+868,Orchard Croissant,Bakery,Orchard,124.00,79.28
+869,Haven Croissant,Bakery,Haven,75.00,44.66
+870,Saffron Croissant,Bakery,Saffron,30.00,23.72
+871,Aster Bagel,Bakery,Aster,117.00,73.49
+872,Nova Bagel,Bakery,Nova,104.00,59.75
+873,River Bagel,Bakery,River,138.00,111.05
+874,Meadow Bagel,Bakery,Meadow,110.00,66.04
+875,Cedar Bagel,Bakery,Cedar,61.00,47.57
+876,Harvest Bagel,Bakery,Harvest,92.00,49.91
+877,Mosaic Bagel,Bakery,Mosaic,89.00,57.49
+878,Orchard Bagel,Bakery,Orchard,67.00,45.17
+879,Haven Bagel,Bakery,Haven,77.00,45.89
+880,Saffron Bagel,Bakery,Saffron,104.00,75.71
+881,Aster Wraps,Bakery,Aster,101.00,57.64
+882,Nova Wraps,Bakery,Nova,83.00,44.89
+883,River Wraps,Bakery,River,81.00,60.07
+884,Meadow Wraps,Bakery,Meadow,97.00,76.01
+885,Cedar Wraps,Bakery,Cedar,152.00,113.39
+886,Harvest Wraps,Bakery,Harvest,50.00,38.60
+887,Mosaic Wraps,Bakery,Mosaic,118.00,72.74
+888,Orchard Wraps,Bakery,Orchard,79.00,66.24
+889,Haven Wraps,Bakery,Haven,89.00,64.48
+890,Saffron Wraps,Bakery,Saffron,91.00,74.52
+891,Aster Pita,Bakery,Aster,78.00,43.07
+892,Nova Pita,Bakery,Nova,53.00,43.38
+893,River Pita,Bakery,River,81.00,48.19
+894,Meadow Pita,Bakery,Meadow,113.00,75.20
+895,Cedar Pita,Bakery,Cedar,80.00,65.57
+896,Harvest Pita,Bakery,Harvest,109.00,83.55
+897,Mosaic Pita,Bakery,Mosaic,69.00,52.96
+898,Orchard Pita,Bakery,Orchard,104.00,83.55
+899,Haven Pita,Bakery,Haven,55.00,29.98
+900,Saffron Pita,Bakery,Saffron,70.00,47.74
+901,Aster Baby Wipes,Baby & Pet Care,Aster,214.00,159.29
+902,Nova Baby Wipes,Baby & Pet Care,Nova,155.00,121.30
+903,River Baby Wipes,Baby & Pet Care,River,231.00,154.58
+904,Meadow Baby Wipes,Baby & Pet Care,Meadow,135.00,113.82
+905,Cedar Baby Wipes,Baby & Pet Care,Cedar,193.00,125.41
+906,Harvest Baby Wipes,Baby & Pet Care,Harvest,204.00,154.35
+907,Mosaic Baby Wipes,Baby & Pet Care,Mosaic,390.00,311.72
+908,Orchard Baby Wipes,Baby & Pet Care,Orchard,431.00,233.76
+909,Haven Baby Wipes,Baby & Pet Care,Haven,209.00,158.03
+910,Saffron Baby Wipes,Baby & Pet Care,Saffron,310.00,265.08
+911,Aster Baby Soap,Baby & Pet Care,Aster,425.00,261.49
+912,Nova Baby Soap,Baby & Pet Care,Nova,203.00,172.71
+913,River Baby Soap,Baby & Pet Care,River,346.00,190.90
+914,Meadow Baby Soap,Baby & Pet Care,Meadow,149.00,101.79
+915,Cedar Baby Soap,Baby & Pet Care,Cedar,160.00,95.89
+916,Harvest Baby Soap,Baby & Pet Care,Harvest,84.00,71.81
+917,Mosaic Baby Soap,Baby & Pet Care,Mosaic,300.00,248.49
+918,Orchard Baby Soap,Baby & Pet Care,Orchard,254.00,196.86
+919,Haven Baby Soap,Baby & Pet Care,Haven,443.00,369.19
+920,Saffron Baby Soap,Baby & Pet Care,Saffron,294.00,191.92
+921,Aster Baby Cereal,Baby & Pet Care,Aster,321.00,209.09
+922,Nova Baby Cereal,Baby & Pet Care,Nova,175.00,107.80
+923,River Baby Cereal,Baby & Pet Care,River,139.00,76.36
+924,Meadow Baby Cereal,Baby & Pet Care,Meadow,213.00,153.38
+925,Cedar Baby Cereal,Baby & Pet Care,Cedar,281.00,157.86
+926,Harvest Baby Cereal,Baby & Pet Care,Harvest,77.00,48.66
+927,Mosaic Baby Cereal,Baby & Pet Care,Mosaic,315.00,183.83
+928,Orchard Baby Cereal,Baby & Pet Care,Orchard,131.00,98.76
+929,Haven Baby Cereal,Baby & Pet Care,Haven,262.00,146.25
+930,Saffron Baby Cereal,Baby & Pet Care,Saffron,230.00,147.45
+931,Aster Diapers,Baby & Pet Care,Aster,345.00,251.51
+932,Nova Diapers,Baby & Pet Care,Nova,213.00,137.62
+933,River Diapers,Baby & Pet Care,River,150.00,87.97
+934,Meadow Diapers,Baby & Pet Care,Meadow,79.00,63.41
+935,Cedar Diapers,Baby & Pet Care,Cedar,174.00,147.62
+936,Harvest Diapers,Baby & Pet Care,Harvest,179.00,103.48
+937,Mosaic Diapers,Baby & Pet Care,Mosaic,231.00,186.48
+938,Orchard Diapers,Baby & Pet Care,Orchard,203.00,110.89
+939,Haven Diapers,Baby & Pet Care,Haven,297.00,240.25
+940,Saffron Diapers,Baby & Pet Care,Saffron,168.00,101.48
+941,Aster Baby Lotion,Baby & Pet Care,Aster,125.00,91.79
+942,Nova Baby Lotion,Baby & Pet Care,Nova,197.00,142.19
+943,River Baby Lotion,Baby & Pet Care,River,195.00,131.66
+944,Meadow Baby Lotion,Baby & Pet Care,Meadow,363.00,275.91
+945,Cedar Baby Lotion,Baby & Pet Care,Cedar,295.00,221.09
+946,Harvest Baby Lotion,Baby & Pet Care,Harvest,203.00,123.14
+947,Mosaic Baby Lotion,Baby & Pet Care,Mosaic,102.00,61.09
+948,Orchard Baby Lotion,Baby & Pet Care,Orchard,446.00,283.04
+949,Haven Baby Lotion,Baby & Pet Care,Haven,358.00,205.01
+950,Saffron Baby Lotion,Baby & Pet Care,Saffron,288.00,201.40
+951,Aster Dog Food,Baby & Pet Care,Aster,246.00,159.57
+952,Nova Dog Food,Baby & Pet Care,Nova,178.00,102.41
+953,River Dog Food,Baby & Pet Care,River,206.00,109.62
+954,Meadow Dog Food,Baby & Pet Care,Meadow,211.00,172.65
+955,Cedar Dog Food,Baby & Pet Care,Cedar,410.00,338.36
+956,Harvest Dog Food,Baby & Pet Care,Harvest,242.00,177.40
+957,Mosaic Dog Food,Baby & Pet Care,Mosaic,285.00,241.83
+958,Orchard Dog Food,Baby & Pet Care,Orchard,192.00,159.90
+959,Haven Dog Food,Baby & Pet Care,Haven,311.00,257.07
+960,Saffron Dog Food,Baby & Pet Care,Saffron,322.00,260.46
+961,Aster Cat Food,Baby & Pet Care,Aster,266.00,190.46
+962,Nova Cat Food,Baby & Pet Care,Nova,65.00,51.44
+963,River Cat Food,Baby & Pet Care,River,86.00,50.97
+964,Meadow Cat Food,Baby & Pet Care,Meadow,304.00,238.81
+965,Cedar Cat Food,Baby & Pet Care,Cedar,363.00,301.89
+966,Harvest Cat Food,Baby & Pet Care,Harvest,164.00,138.31
+967,Mosaic Cat Food,Baby & Pet Care,Mosaic,113.00,67.41
+968,Orchard Cat Food,Baby & Pet Care,Orchard,241.00,179.81
+969,Haven Cat Food,Baby & Pet Care,Haven,289.00,162.52
+970,Saffron Cat Food,Baby & Pet Care,Saffron,165.00,117.46
+971,Aster Pet Treats,Baby & Pet Care,Aster,208.00,149.79
+972,Nova Pet Treats,Baby & Pet Care,Nova,169.00,128.70
+973,River Pet Treats,Baby & Pet Care,River,127.00,97.54
+974,Meadow Pet Treats,Baby & Pet Care,Meadow,98.00,71.01
+975,Cedar Pet Treats,Baby & Pet Care,Cedar,322.00,275.96
+976,Harvest Pet Treats,Baby & Pet Care,Harvest,132.00,86.44
+977,Mosaic Pet Treats,Baby & Pet Care,Mosaic,215.00,165.07
+978,Orchard Pet Treats,Baby & Pet Care,Orchard,198.00,113.79
+979,Haven Pet Treats,Baby & Pet Care,Haven,288.00,177.78
+980,Saffron Pet Treats,Baby & Pet Care,Saffron,166.00,126.11
+981,Aster Pet Shampoo,Baby & Pet Care,Aster,149.00,92.57
+982,Nova Pet Shampoo,Baby & Pet Care,Nova,161.00,91.90
+983,River Pet Shampoo,Baby & Pet Care,River,133.00,90.75
+984,Meadow Pet Shampoo,Baby & Pet Care,Meadow,238.00,173.59
+985,Cedar Pet Shampoo,Baby & Pet Care,Cedar,291.00,154.41
+986,Harvest Pet Shampoo,Baby & Pet Care,Harvest,121.00,76.06
+987,Mosaic Pet Shampoo,Baby & Pet Care,Mosaic,150.00,115.02
+988,Orchard Pet Shampoo,Baby & Pet Care,Orchard,306.00,202.92
+989,Haven Pet Shampoo,Baby & Pet Care,Haven,250.00,146.06
+990,Saffron Pet Shampoo,Baby & Pet Care,Saffron,146.00,107.42
+991,Aster Pet Pads,Baby & Pet Care,Aster,186.00,113.10
+992,Nova Pet Pads,Baby & Pet Care,Nova,102.00,86.27
+993,River Pet Pads,Baby & Pet Care,River,412.00,245.56
+994,Meadow Pet Pads,Baby & Pet Care,Meadow,232.00,186.82
+995,Cedar Pet Pads,Baby & Pet Care,Cedar,215.00,154.44
+996,Harvest Pet Pads,Baby & Pet Care,Harvest,413.00,348.43
+997,Mosaic Pet Pads,Baby & Pet Care,Mosaic,192.00,143.18
+998,Orchard Pet Pads,Baby & Pet Care,Orchard,197.00,108.08
+999,Haven Pet Pads,Baby & Pet Care,Haven,259.00,191.75
+1000,Saffron Pet Pads,Baby & Pet Care,Saffron,160.00,89.28

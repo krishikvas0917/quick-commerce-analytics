@@ -1,0 +1,188 @@
+order_id,order_date,city,order_status,payment_method,payment_status,expected_collections,actual_collections,variance
+424,2025-01-05,Hyderabad,Delivered,UPI,Settled,402.25,392.25,10.0
+1271,2025-01-13,Hyderabad,Delivered,UPI,Settled,302.6,292.6,10.0
+5806,2025-03-01,Noida,Delivered,UPI,Settled,465.55,455.55,10.0
+11712,2025-04-20,Mumbai,Delivered,Card,Settled,224.1,214.1,10.0
+13472,2025-05-05,Bengaluru,Delivered,UPI,Settled,224.05,214.05,10.0
+14968,2025-05-16,Noida,Delivered,Card,Settled,282.45,272.45,10.0
+18427,2025-06-12,Gurugram,Delivered,UPI,Settled,360.1,350.1,10.0
+31106,2025-09-11,Bengaluru,Delivered,UPI,Settled,496.0,486.0,10.0
+31990,2025-09-17,Delhi,Delivered,Cash on Delivery,Settled,477.6,467.6,10.0
+32768,2025-09-22,Hyderabad,Delivered,Cash on Delivery,Settled,1373.8,1363.8,10.0
+33869,2025-09-30,Delhi,Delivered,Cash on Delivery,Settled,512.15,502.15,10.0
+36616,2025-10-15,Delhi,Delivered,Card,Settled,630.35,620.35,10.0
+38174,2025-10-24,Delhi,Delivered,UPI,Settled,586.3,576.3,10.0
+40567,2025-11-07,Delhi,Delivered,Card,Settled,554.6,544.6,10.0
+47085,2025-12-15,Mumbai,Delivered,Card,Settled,505.0,495.0,10.0
+47475,2025-12-18,Mumbai,Delivered,UPI,Settled,173.0,163.0,10.0
+49016,2025-12-26,Hyderabad,Delivered,Cash on Delivery,Settled,214.3,204.3,10.0
+1531,2025-01-16,Mumbai,Delivered,Card,Settled,541.8,536.8,5.0
+3188,2025-02-02,Gurugram,Delivered,UPI,Settled,296.5,291.5,5.0
+3286,2025-02-03,Noida,Delivered,UPI,Settled,209.0,204.0,5.0
+7007,2025-03-11,Gurugram,Delivered,Cash on Delivery,Settled,354.5,349.5,5.0
+7183,2025-03-13,Mumbai,Delivered,Card,Settled,512.65,507.65,5.0
+10585,2025-04-11,Delhi,Delivered,Card,Settled,245.3,240.3,5.0
+11323,2025-04-17,Delhi,Delivered,Wallet,Settled,998.15,993.15,5.0
+12983,2025-05-01,Gurugram,Delivered,Card,Settled,340.2,335.2,5.0
+13457,2025-05-04,Delhi,Delivered,Cash on Delivery,Settled,311.4,306.4,5.0
+13789,2025-05-07,Gurugram,Delivered,Cash on Delivery,Settled,222.85,217.85,5.0
+13844,2025-05-08,Gurugram,Delivered,Card,Settled,117.2,112.2,5.0
+15438,2025-05-20,Delhi,Delivered,UPI,Settled,540.6,535.6,5.0
+18098,2025-06-09,Mumbai,Delivered,UPI,Settled,525.8,520.8,5.0
+20572,2025-06-29,Delhi,Delivered,UPI,Settled,374.65,369.65,5.0
+23018,2025-07-17,Mumbai,Delivered,Card,Settled,442.4,437.4,5.0
+23816,2025-07-23,Mumbai,Delivered,UPI,Settled,691.6,686.6,5.0
+24556,2025-07-28,Bengaluru,Delivered,Card,Settled,60.35,55.35,5.0
+25604,2025-08-05,Hyderabad,Delivered,UPI,Settled,86.0,81.0,5.0
+27835,2025-08-20,Hyderabad,Delivered,Card,Settled,174.0,169.0,5.0
+29767,2025-09-02,Bengaluru,Delivered,UPI,Settled,679.0,674.0,5.0
+30290,2025-09-06,Gurugram,Delivered,UPI,Settled,332.4,327.4,5.0
+31577,2025-09-14,Delhi,Delivered,UPI,Settled,199.8,194.8,5.0
+34430,2025-10-03,Noida,Delivered,Wallet,Settled,135.25,130.25,5.0
+36300,2025-10-13,Bengaluru,Delivered,Card,Settled,458.0,453.0,5.0
+36822,2025-10-17,Delhi,Delivered,UPI,Settled,311.0,306.0,5.0
+39312,2025-10-30,Gurugram,Delivered,Card,Settled,898.85,893.85,5.0
+40940,2025-11-09,Mumbai,Delivered,UPI,Settled,349.8,344.8,5.0
+46376,2025-12-11,Bengaluru,Delivered,Wallet,Settled,561.0,556.0,5.0
+46694,2025-12-13,Mumbai,Delivered,UPI,Settled,469.3,464.3,5.0
+47155,2025-12-16,Noida,Delivered,Wallet,Settled,726.7,721.7,5.0
+47819,2025-12-19,Delhi,Delivered,UPI,Settled,1737.35,1732.35,5.0
+48209,2025-12-21,Bengaluru,Delivered,Card,Settled,494.0,489.0,5.0
+48433,2025-12-23,Mumbai,Delivered,UPI,Settled,396.0,391.0,5.0
+38454,2025-10-25,Delhi,Delivered,Wallet,Settled,131.2,126.2,5.0
+276,2025-01-03,Mumbai,Delivered,UPI,Settled,926.1,924.1,2.0
+298,2025-01-04,Delhi,Delivered,UPI,Settled,257.0,255.0,2.0
+1136,2025-01-12,Bengaluru,Delivered,Card,Settled,381.6,379.6,2.0
+2111,2025-01-22,Noida,Delivered,UPI,Settled,506.8,504.8,2.0
+2810,2025-01-29,Noida,Delivered,UPI,Settled,76.0,74.0,2.0
+6387,2025-03-06,Mumbai,Delivered,UPI,Settled,405.55,403.55,2.0
+6753,2025-03-09,Bengaluru,Delivered,UPI,Settled,822.65,820.65,2.0
+6979,2025-03-11,Delhi,Delivered,Cash on Delivery,Settled,708.65,706.65,2.0
+7534,2025-03-16,Delhi,Delivered,UPI,Settled,472.95,470.95,2.0
+10963,2025-04-14,Noida,Delivered,UPI,Settled,570.6,568.6,2.0
+11317,2025-04-17,Hyderabad,Delivered,UPI,Settled,760.05,758.05,2.0
+12984,2025-05-01,Gurugram,Delivered,Card,Settled,937.35,935.35,2.0
+14114,2025-05-10,Mumbai,Delivered,UPI,Settled,166.0,164.0,2.0
+14806,2025-05-15,Noida,Delivered,Cash on Delivery,Settled,692.3,690.3,2.0
+15423,2025-05-19,Delhi,Delivered,UPI,Settled,77.0,75.0,2.0
+16912,2025-05-31,Delhi,Delivered,Cash on Delivery,Settled,302.25,300.25,2.0
+19826,2025-06-23,Mumbai,Delivered,Cash on Delivery,Settled,889.2,887.2,2.0
+20085,2025-06-25,Noida,Delivered,Cash on Delivery,Settled,243.4,241.4,2.0
+20286,2025-06-26,Noida,Delivered,UPI,Settled,587.7,585.7,2.0
+20964,2025-07-02,Gurugram,Delivered,UPI,Settled,866.8,864.8,2.0
+21092,2025-07-03,Bengaluru,Delivered,Cash on Delivery,Settled,500.2,498.2,2.0
+23957,2025-07-24,Gurugram,Delivered,UPI,Settled,519.9,517.9,2.0
+25206,2025-08-02,Bengaluru,Delivered,Cash on Delivery,Settled,314.6,312.6,2.0
+25541,2025-08-04,Delhi,Delivered,UPI,Settled,214.0,212.0,2.0
+26568,2025-08-11,Bengaluru,Delivered,UPI,Settled,510.75,508.75,2.0
+26993,2025-08-14,Hyderabad,Delivered,UPI,Settled,284.55,282.55,2.0
+27249,2025-08-16,Hyderabad,Delivered,Card,Settled,894.8,892.8,2.0
+27350,2025-08-16,Bengaluru,Delivered,UPI,Settled,254.0,252.0,2.0
+27734,2025-08-19,Gurugram,Delivered,Cash on Delivery,Settled,530.8,528.8,2.0
+28162,2025-08-22,Mumbai,Delivered,Cash on Delivery,Settled,580.0,578.0,2.0
+28756,2025-08-26,Noida,Delivered,UPI,Settled,184.0,182.0,2.0
+28825,2025-08-27,Mumbai,Delivered,UPI,Settled,531.55,529.55,2.0
+32364,2025-09-20,Bengaluru,Delivered,Card,Settled,113.05,111.05,2.0
+33330,2025-09-26,Bengaluru,Delivered,UPI,Settled,1029.4,1027.4,2.0
+34262,2025-10-02,Noida,Delivered,UPI,Settled,415.9,413.9,2.0
+34428,2025-10-03,Mumbai,Delivered,UPI,Settled,508.1,506.1,2.0
+34703,2025-10-05,Bengaluru,Delivered,UPI,Settled,856.1,854.1,2.0
+35061,2025-10-07,Bengaluru,Delivered,Card,Settled,768.6,766.6,2.0
+38069,2025-10-23,Gurugram,Delivered,Wallet,Settled,196.0,194.0,2.0
+38498,2025-10-25,Gurugram,Delivered,Cash on Delivery,Settled,472.3,470.3,2.0
+38510,2025-10-25,Noida,Delivered,Card,Settled,421.5,419.5,2.0
+38977,2025-10-28,Bengaluru,Delivered,UPI,Settled,667.5,665.5,2.0
+39940,2025-11-03,Delhi,Delivered,Card,Settled,505.8,503.8,2.0
+41787,2025-11-14,Gurugram,Delivered,UPI,Settled,1330.55,1328.55,2.0
+42000,2025-11-15,Delhi,Delivered,UPI,Settled,771.25,769.25,2.0
+42050,2025-11-16,Gurugram,Delivered,UPI,Settled,100.0,98.0,2.0
+42286,2025-11-17,Hyderabad,Delivered,Card,Settled,316.4,314.4,2.0
+43048,2025-11-22,Hyderabad,Delivered,UPI,Settled,285.0,283.0,2.0
+43679,2025-11-26,Bengaluru,Delivered,UPI,Settled,356.5,354.5,2.0
+44107,2025-11-29,Hyderabad,Delivered,UPI,Settled,425.0,423.0,2.0
+44842,2025-12-03,Noida,Delivered,UPI,Settled,826.8,824.8,2.0
+45437,2025-12-06,Delhi,Delivered,Card,Settled,126.0,124.0,2.0
+46868,2025-12-14,Delhi,Delivered,Card,Settled,182.2,180.2,2.0
+49511,2025-12-29,Mumbai,Delivered,UPI,Settled,353.8,351.8,2.0
+263,2025-01-03,Noida,Delivered,UPI,Settled,334.5,333.5,1.0
+915,2025-01-10,Delhi,Delivered,Card,Settled,544.55,543.55,1.0
+917,2025-01-10,Hyderabad,Delivered,UPI,Settled,669.8,668.8,1.0
+4314,2025-02-14,Hyderabad,Delivered,UPI,Settled,367.8,366.8,1.0
+6472,2025-03-07,Delhi,Delivered,Card,Settled,480.6,479.6,1.0
+6818,2025-03-10,Hyderabad,Delivered,UPI,Settled,51.3,50.3,1.0
+6895,2025-03-10,Noida,Delivered,Card,Settled,979.0,978.0,1.0
+7144,2025-03-13,Gurugram,Delivered,UPI,Settled,336.0,335.0,1.0
+7610,2025-03-16,Hyderabad,Delivered,UPI,Settled,815.6,814.6,1.0
+7661,2025-03-17,Noida,Delivered,UPI,Settled,611.0,610.0,1.0
+7879,2025-03-19,Noida,Delivered,UPI,Settled,218.4,217.4,1.0
+8073,2025-03-21,Bengaluru,Delivered,Wallet,Settled,745.25,744.25,1.0
+8328,2025-03-23,Gurugram,Delivered,UPI,Settled,614.25,613.25,1.0
+9409,2025-04-01,Noida,Delivered,UPI,Settled,648.35,647.35,1.0
+10856,2025-04-13,Hyderabad,Delivered,UPI,Settled,815.55,814.55,1.0
+11259,2025-04-16,Hyderabad,Delivered,UPI,Settled,79.0,78.0,1.0
+12158,2025-04-24,Bengaluru,Delivered,Card,Settled,384.3,383.3,1.0
+12863,2025-04-30,Mumbai,Delivered,Cash on Delivery,Settled,454.0,453.0,1.0
+14188,2025-05-10,Gurugram,Delivered,UPI,Settled,845.6,844.6,1.0
+14295,2025-05-11,Delhi,Delivered,UPI,Settled,191.0,190.0,1.0
+14450,2025-05-12,Delhi,Delivered,UPI,Settled,87.0,86.0,1.0
+14482,2025-05-13,Gurugram,Delivered,UPI,Settled,559.55,558.55,1.0
+16113,2025-05-25,Hyderabad,Delivered,UPI,Settled,508.9,507.9,1.0
+16873,2025-05-31,Noida,Delivered,UPI,Settled,145.8,144.8,1.0
+17294,2025-06-03,Mumbai,Delivered,Wallet,Settled,1162.05,1161.05,1.0
+19618,2025-06-21,Hyderabad,Delivered,UPI,Settled,395.1,394.1,1.0
+19961,2025-06-24,Hyderabad,Delivered,UPI,Settled,753.0,752.0,1.0
+20057,2025-06-25,Bengaluru,Delivered,UPI,Settled,82.0,81.0,1.0
+20863,2025-07-01,Mumbai,Delivered,Wallet,Settled,887.0,886.0,1.0
+21095,2025-07-03,Bengaluru,Delivered,Wallet,Settled,392.8,391.8,1.0
+21562,2025-07-06,Mumbai,Delivered,UPI,Settled,86.0,85.0,1.0
+21787,2025-07-08,Hyderabad,Delivered,UPI,Settled,345.7,344.7,1.0
+22206,2025-07-11,Bengaluru,Delivered,UPI,Settled,960.0,959.0,1.0
+24301,2025-07-26,Delhi,Delivered,Card,Settled,898.95,897.95,1.0
+24795,2025-07-30,Gurugram,Delivered,UPI,Settled,254.0,253.0,1.0
+25446,2025-08-03,Gurugram,Delivered,Card,Settled,183.85,182.85,1.0
+26426,2025-08-10,Delhi,Delivered,UPI,Settled,462.2,461.2,1.0
+26535,2025-08-11,Mumbai,Delivered,UPI,Settled,439.55,438.55,1.0
+26708,2025-08-12,Mumbai,Delivered,Cash on Delivery,Settled,38.95,37.95,1.0
+27005,2025-08-14,Mumbai,Delivered,UPI,Settled,552.75,551.75,1.0
+27255,2025-08-16,Hyderabad,Delivered,Card,Settled,501.15,500.15,1.0
+27300,2025-08-16,Mumbai,Delivered,UPI,Settled,323.0,322.0,1.0
+27366,2025-08-17,Gurugram,Delivered,Cash on Delivery,Settled,96.9,95.9,1.0
+27475,2025-08-17,Delhi,Delivered,Card,Settled,94.05,93.05,1.0
+27784,2025-08-19,Mumbai,Delivered,UPI,Settled,565.6,564.6,1.0
+28213,2025-08-22,Delhi,Delivered,Wallet,Settled,64.0,63.0,1.0
+28906,2025-08-27,Noida,Delivered,Cash on Delivery,Settled,526.2,525.2,1.0
+29057,2025-08-28,Hyderabad,Delivered,UPI,Settled,522.6,521.6,1.0
+29627,2025-09-01,Noida,Delivered,Card,Settled,543.2,542.2,1.0
+31477,2025-09-14,Bengaluru,Delivered,Cash on Delivery,Settled,605.3,604.3,1.0
+31974,2025-09-17,Mumbai,Delivered,Wallet,Settled,333.0,332.0,1.0
+32338,2025-09-20,Bengaluru,Delivered,Wallet,Settled,467.9,466.9,1.0
+33643,2025-09-28,Delhi,Delivered,UPI,Settled,96.0,95.0,1.0
+33778,2025-09-29,Hyderabad,Delivered,UPI,Settled,321.65,320.65,1.0
+34163,2025-10-02,Noida,Delivered,UPI,Settled,1289.9,1288.9,1.0
+35173,2025-10-07,Mumbai,Delivered,UPI,Settled,229.6,228.6,1.0
+35450,2025-10-09,Delhi,Delivered,Wallet,Settled,542.4,541.4,1.0
+36162,2025-10-13,Delhi,Delivered,UPI,Settled,88.85,87.85,1.0
+36400,2025-10-14,Noida,Delivered,UPI,Settled,189.0,188.0,1.0
+36640,2025-10-15,Mumbai,Delivered,Card,Settled,434.45,433.45,1.0
+36947,2025-10-17,Mumbai,Delivered,UPI,Settled,310.0,309.0,1.0
+37288,2025-10-19,Noida,Delivered,UPI,Settled,770.7,769.7,1.0
+38596,2025-10-26,Bengaluru,Delivered,UPI,Settled,356.0,355.0,1.0
+39087,2025-10-29,Delhi,Delivered,Card,Settled,245.2,244.2,1.0
+39191,2025-10-29,Mumbai,Delivered,UPI,Settled,523.85,522.85,1.0
+40414,2025-11-06,Bengaluru,Delivered,Wallet,Settled,295.0,294.0,1.0
+40488,2025-11-06,Gurugram,Delivered,UPI,Settled,215.0,214.0,1.0
+41081,2025-11-09,Gurugram,Delivered,Card,Settled,166.0,165.0,1.0
+41752,2025-11-14,Hyderabad,Delivered,UPI,Settled,638.3,637.3,1.0
+41975,2025-11-15,Hyderabad,Delivered,Card,Settled,220.2,219.2,1.0
+42794,2025-11-21,Bengaluru,Delivered,UPI,Settled,67.45,66.45,1.0
+42999,2025-11-22,Bengaluru,Delivered,Card,Settled,98.0,97.0,1.0
+43941,2025-11-27,Noida,Delivered,UPI,Settled,309.35,308.35,1.0
+44186,2025-11-29,Mumbai,Delivered,Wallet,Settled,594.15,593.15,1.0
+45341,2025-12-06,Bengaluru,Delivered,UPI,Settled,621.4,620.4,1.0
+46672,2025-12-13,Noida,Delivered,Card,Settled,703.25,702.25,1.0
+47185,2025-12-16,Delhi,Delivered,Card,Settled,513.1,512.1,1.0
+47753,2025-12-19,Mumbai,Delivered,UPI,Settled,396.6,395.6,1.0
+48320,2025-12-22,Hyderabad,Delivered,Card,Settled,447.4,446.4,1.0
+48675,2025-12-24,Delhi,Delivered,UPI,Settled,489.8,488.8,1.0
+49735,2025-12-30,Hyderabad,Delivered,UPI,Settled,268.8,267.8,1.0
+25740,2025-08-06,Mumbai,Delivered,Wallet,Settled,256.4,255.4,1.0

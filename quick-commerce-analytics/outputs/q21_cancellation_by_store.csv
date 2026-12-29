@@ -1,0 +1,15 @@
+store_id,store_name,city,placed_orders,cancelled_orders,cancel_pct,pp_above_company
+11,Gurugram Hub 01,Gurugram,1383,83,6.0,1.1
+1,Delhi Hub 01,Delhi,1833,105,5.73,0.82
+6,Noida Hub 01,Noida,1189,68,5.72,0.82
+3,Delhi Hub 03,Delhi,1851,100,5.4,0.5
+2,Delhi Hub 02,Delhi,1811,97,5.36,0.45
+18,Mumbai Hub 03,Mumbai,1960,105,5.36,0.45
+14,Gurugram Hub 04,Gurugram,1407,75,5.33,0.43
+20,Mumbai Hub 05,Mumbai,1977,105,5.31,0.41
+13,Gurugram Hub 03,Gurugram,1366,72,5.27,0.37
+5,Delhi Hub 05,Delhi,1770,93,5.25,0.35
+12,Gurugram Hub 02,Gurugram,1381,71,5.14,0.24
+24,Bengaluru Hub 04,Bengaluru,2045,105,5.13,0.23
+19,Mumbai Hub 04,Mumbai,2022,103,5.09,0.19
+8,Noida Hub 03,Noida,1222,62,5.07,0.17

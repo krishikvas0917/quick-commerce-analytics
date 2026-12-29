@@ -1,0 +1,31 @@
+store_id,store_name,product_id,product_name,category,stock_on_hand,reorder_point,units_30d,priority_status
+16,Mumbai Hub 01,38,Orchard Potato,Fresh Produce,15,15,11,Low stock
+23,Bengaluru Hub 03,29,Haven Tomato,Fresh Produce,8,9,9,Low stock
+24,Bengaluru Hub 04,161,Aster Yogurt,Dairy & Eggs,0,8,8,Stockout
+19,Mumbai Hub 04,10,Saffron Apple,Fresh Produce,2,4,8,Low stock
+21,Bengaluru Hub 01,89,Haven Mango,Fresh Produce,4,7,8,Low stock
+22,Bengaluru Hub 02,137,Mosaic Butter,Dairy & Eggs,5,7,8,Low stock
+28,Hyderabad Hub 03,217,Mosaic Atta,Staples,5,13,8,Low stock
+12,Gurugram Hub 02,53,River Carrot,Fresh Produce,8,14,8,Low stock
+19,Mumbai Hub 04,100,Saffron Orange,Fresh Produce,8,14,8,Low stock
+22,Bengaluru Hub 02,61,Aster Cucumber,Fresh Produce,9,11,8,Low stock
+16,Mumbai Hub 01,193,River Buttermilk,Dairy & Eggs,13,15,8,Low stock
+22,Bengaluru Hub 02,859,Haven Cake,Bakery,0,12,7,Stockout
+20,Mumbai Hub 05,205,Cedar Rice,Staples,2,4,7,Low stock
+3,Delhi Hub 03,248,Orchard Salt,Staples,3,7,7,Low stock
+15,Gurugram Hub 05,157,Mosaic Eggs,Dairy & Eggs,3,8,7,Low stock
+24,Bengaluru Hub 04,199,Haven Buttermilk,Dairy & Eggs,3,7,7,Low stock
+25,Bengaluru Hub 05,17,Mosaic Banana,Fresh Produce,3,7,7,Low stock
+4,Delhi Hub 04,96,Harvest Orange,Fresh Produce,4,9,7,Low stock
+21,Bengaluru Hub 01,124,Meadow Paneer,Dairy & Eggs,4,4,7,Low stock
+25,Bengaluru Hub 05,24,Meadow Tomato,Fresh Produce,4,7,7,Low stock
+22,Bengaluru Hub 02,178,Orchard Cream,Dairy & Eggs,5,10,7,Low stock
+19,Mumbai Hub 04,57,Mosaic Carrot,Fresh Produce,6,11,7,Low stock
+4,Delhi Hub 04,442,Nova Coffee,Beverages,7,8,7,Low stock
+18,Mumbai Hub 03,487,Mosaic Coconut Water,Beverages,7,8,7,Low stock
+21,Bengaluru Hub 01,228,Orchard Dal,Staples,7,12,7,Low stock
+24,Bengaluru Hub 04,204,Meadow Rice,Staples,7,7,7,Low stock
+14,Gurugram Hub 04,450,Saffron Coffee,Beverages,9,9,7,Low stock
+21,Bengaluru Hub 01,80,Saffron Spinach,Fresh Produce,9,9,7,Low stock
+1,Delhi Hub 01,70,Saffron Cucumber,Fresh Produce,0,14,6,Stockout
+2,Delhi Hub 02,205,Cedar Rice,Staples,0,9,6,Stockout

@@ -1,0 +1,7 @@
+city,delivered_orders,avg_delivery_minutes,on_time_orders,on_time_pct
+Hyderabad,6999,16.56,2860,40.86
+Gurugram,6527,16.53,2790,42.75
+Mumbai,9469,17.1,4160,43.93
+Noida,5850,17.96,2707,46.27
+Bengaluru,10038,17.12,4685,46.67
+Delhi,8665,15.84,4156,47.96

@@ -1,0 +1,5 @@
+cancel_reason,cancelled_orders,refunded_orders,amount_refunded
+Customer request,997,644,304667.1
+Item unavailable,679,448,215950.95
+Payment failure,486,337,155601.95
+Store capacity,290,186,90612.7

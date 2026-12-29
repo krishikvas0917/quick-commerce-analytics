@@ -1,0 +1,10 @@
+check_name,errors
+order_item_total_mismatch,0
+missing_order_items,0
+missing_delivery,0
+missing_payment,0
+customer_order_before_signup,0
+store_city_mismatch,0
+delivery_status_mismatch,0
+invalid_cancel_reason,0
+invalid_payment_status,0

@@ -1,0 +1,33 @@
+query,name,business_question,rows
+Q01,executive_kpis,What are the headline business KPIs for 2025?,1
+Q02,monthly_revenue,How did delivered revenue evolve month by month?,12
+Q03,month_over_month_growth,What is monthly revenue growth?,12
+Q04,city_performance,Which cities lead on delivered revenue and margin?,6
+Q05,revenue_by_category,Which categories generate revenue and gross profit?,10
+Q06,top_products,What are the top 15 SKUs by net merchandise sales?,15
+Q07,category_product_ranking,What are the top three products in each category?,30
+Q08,basket_size,How does basket size relate to average order value?,4
+Q09,repeat_customer_rate,What share of purchasing customers placed 2+ delivered orders?,1
+Q10,customer_membership,How does membership relate to purchasing and revenue?,2
+Q11,customer_acquisition,Which acquisition channels attract active repeat buyers?,5
+Q12,top_customers,Which customers generate the highest observed revenue?,20
+Q13,rfm_segments,"Segment purchasing customers by relative recency, frequency and monetary value.",5
+Q14,cohort_retention,What share of each first-purchase cohort returns in later months?,78
+Q15,dormant_high_value,Which high-value customers purchased earlier but not in Q4?,30
+Q16,unconverted_customers,Which channels have customers with no delivered order?,5
+Q17,delivery_sla,How often are delivered orders on time by city?,6
+Q18,store_sla,Rank stores by lowest SLA compliance.,30
+Q19,hourly_load,Which hours need capacity planning?,17
+Q20,cancellation_reasons,Why are orders cancelled?,4
+Q21,cancellation_by_store,Which stores have unusually high cancellation rates?,14
+Q22,stock_health,How many store-SKU combinations are out of stock or below reorder point?,6
+Q23,reorder_priority,Prioritize low-stock items using recent 30-day delivered sales.,30
+Q24,category_stockouts,Which categories have the highest stockout rate?,10
+Q25,profit_bridge,Bridge delivered gross merchandise sales to contribution.,1
+Q26,store_profitability,Rank stores by contribution and show their margin.,30
+Q27,negative_contribution,What share of delivered orders lose money on variable costs?,6
+Q28,payment_summary,"What was captured, refunded and retained by payment method?",4
+Q29,payment_reconciliation,Identify order-level differences between expected and actual net collections.,187
+Q30,reconciliation_summary,Quantify monthly cash collection variances and exceptions.,12
+Q31,discount_bands,How do discount levels relate to merchandise margin?,4
+Q32,refund_summary,Quantify refunds on cancelled orders by reason.,4
